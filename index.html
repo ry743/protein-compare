@@ -3,36 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>プロテイン1食いくら</title>
+<title>プロテインリサーチ｜価格・含有率・レビューで比べる</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 /* Layout idea: a gym scoreboard. Price per serving is the big condensed number; three "picks" up top, a compact list below. */
 :root {
-  --bg: #eceef1;
-  --card: #ffffff;
-  --ink: #101820;
-  --muted: #5d6874;
-  --line: #dde1e6;
-  --cta: #f0561a;
-  --cta-ink: #ffffff;
-  --star: #d98a00;
-  --soft: #f4f5f7;
+  --bg: #0b0c0e; --card: #16181c; --ink: #f4f5f2; --muted: #9ba1a8; --line: #2a2d33;
+  --cta: #d4ff2e; --cta-ink: #0b0c0e; --star: #ffb020; --soft: #22252a;
   --score: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
   --body: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0f141a; --card: #182029; --ink: #f1f4f7; --muted: #9aa6b2; --line: #2a343f;
-    --cta: #ff7a3d; --cta-ink: #1b0f08; --star: #f0b429; --soft: #1f2933;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --bg: #0f141a; --card: #182029; --ink: #f1f4f7; --muted: #9aa6b2; --line: #2a343f;
-  --cta: #ff7a3d; --cta-ink: #1b0f08; --star: #f0b429; --soft: #1f2933;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -42,8 +23,13 @@ body { background: var(--bg); color: var(--ink); font-family: var(--body); font-
 
 .eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; color: var(--muted); }
 .pr { font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--muted); border: 1px solid var(--muted); border-radius: 3px; padding: 0 5px; line-height: 1.5; }
-h1 { font-size: clamp(32px, 9.5vw, 46px); font-weight: 900; line-height: 1.2; margin: 0 0 10px; letter-spacing: -.01em; text-wrap: balance; }
+h1 { font-family: var(--score); text-transform: uppercase; font-size: clamp(44px, 14vw, 68px); font-weight: 700; letter-spacing: .01em; line-height: 1.2; margin: 0 0 10px; letter-spacing: -.01em; text-wrap: balance; }
+.sitejp { margin: 0 0 12px; font-size: 18px; font-weight: 900; }
 h1 em { font-style: normal; color: var(--cta); }
+.stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin: 0 0 22px; }
+.stat { background: var(--card); border-radius: 12px; padding: 10px 12px; border-left: 3px solid var(--cta); }
+.stat b { display: block; font-family: var(--score); font-size: 30px; line-height: 1.05; font-weight: 700; }
+.stat span { font-size: 11.5px; color: var(--muted); }
 .lead { margin: 0 0 6px; color: var(--muted); font-size: 14.5px; }
 .ad { margin: 0 0 20px; font-size: 12.5px; color: var(--muted); }
 
@@ -54,7 +40,7 @@ h1 em { font-style: normal; color: var(--cta); }
 .chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0; scrollbar-width: none; }
 .chips::-webkit-scrollbar { display: none; }
 .chips button { flex: none; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; color: var(--ink); background: var(--soft); border: 0; border-radius: 999px; padding: 0 14px; min-height: 38px; }
-.chips button[aria-pressed="true"] { background: var(--ink); color: var(--card); font-weight: 700; }
+.chips button[aria-pressed="true"] { background: var(--cta); color: var(--cta-ink); font-weight: 900; }
 
 h2 { font-size: 17px; font-weight: 900; margin: 0 0 12px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
 h2 small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
@@ -62,7 +48,7 @@ h2 small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
 
 .card { background: var(--card); border-radius: 14px; padding: 14px; }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-.tag { font-size: 12px; font-weight: 700; background: var(--ink); color: var(--card); border-radius: 4px; padding: 1px 8px; }
+.tag { font-size: 12px; font-weight: 900; background: var(--cta); color: var(--cta-ink); border-radius: 4px; padding: 1px 8px; }
 .tag.kind { background: var(--soft); color: var(--muted); font-weight: 500; }
 .body { display: flex; gap: 14px; align-items: flex-start; }
 .thumb { flex: none; width: 96px; height: 96px; object-fit: contain; background: #fff; border-radius: 10px; border: 1px solid var(--line); }
@@ -102,10 +88,12 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 </head>
 <body>
 <div class="wrap">
-  <p class="eyebrow"><span class="pr">PR</span>プロテイン価格ガイド</p>
-  <h1>プロテイン、<br>1食 <em>いくら</em>？</h1>
-  <p class="lead">Yahoo!ショッピングで人気の商品を、1食あたりの値段で比べました。毎朝6時ごろに更新します。<span id="updated"></span></p>
+  <p class="eyebrow"><span class="pr">PR</span>価格・含有率・レビューのデータ比較</p>
+  <h1>Protein <em>Research</em></h1>
+  <p class="sitejp">プロテインリサーチ</p>
+  <p class="lead">筋肉をつけたい人も、健康のために摂りたい人も。Yahoo!ショッピングの人気プロテインを、価格・タンパク質含有率・レビューで比べます。毎朝6時ごろ自動更新。<span id="updated"></span></p>
   <p class="ad">このページは広告（アフィリエイトリンク）を含みます。</p>
+  <div class="stats" id="stats"></div>
 
   <div class="panel">
     <div class="row"><span class="lab">種類</span><div class="chips" id="fGroup"></div></div>
@@ -139,8 +127,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 <script>
 var GROUPS = ["すべて", "ホエイ", "ソイ", "WPI"];
 var SERVINGS = [20, 30, 40];
-var SORTS = [{ id: "cheap", label: "1食が安い順" }, { id: "protein", label: "タンパク質あたり" }, { id: "review", label: "レビューが多い順" }];
-var state = { group: "すべて", serving: 30, sort: "cheap" };
+var SORTS = [{ id: "pct", label: "タンパク質含有率が高い順" }, { id: "review", label: "レビューが多い順" }, { id: "cheap", label: "1食が安い順" }, { id: "protein", label: "タンパク質あたりが安い順" }];
+var state = { group: "すべて", serving: 30, sort: "review" };
 var DATA = { items: [], updated: "", sample: false };
 
 function $(id) { return document.getElementById(id); }
@@ -208,17 +196,20 @@ function card(it, labels, big) {
 
   var deal = h("div", "deal");
   var bigp = h("div", "big");
-  var useProtein = state.sort === "protein" && it.per_kg_protein;
-  bigp.appendChild(h("span", "u", useProtein ? "タンパク質100gあたり" : "1食（" + state.serving + "g）あたり"));
-  var b = h("b"); b.appendChild(h("i", null, "¥"));
-  b.appendChild(document.createTextNode(useProtein ? yen(Math.round(it.per_kg_protein / 10)) : fmtServing(perServing(it))));
+  var mode = (state.sort === "pct" && it.protein_pct) ? "pct" : (state.sort === "protein" && it.per_kg_protein) ? "prot" : "price";
+  bigp.appendChild(h("span", "u", mode === "pct" ? "タンパク質含有率" : mode === "prot" ? "タンパク質100gあたり" : "1食（" + state.serving + "g）あたり"));
+  var b = h("b");
+  if (mode === "pct") { b.appendChild(document.createTextNode(String(it.protein_pct))); b.appendChild(h("i", null, "%")); }
+  else { b.appendChild(h("i", null, "¥")); b.appendChild(document.createTextNode(mode === "prot" ? yen(Math.round(it.per_kg_protein / 10)) : fmtServing(perServing(it)))); }
   bigp.appendChild(b);
   deal.appendChild(bigp);
   var sub = h("div", "sub");
   var strong = h("strong", null, "¥" + yen(it.price));
   sub.appendChild(strong);
   sub.appendChild(document.createTextNode(" ／ " + fmtGrams(it.grams)));
-  if (it.protein_pct) { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("タンパク質含有率 約" + it.protein_pct + "%")); }
+  if (it.protein_pct && state.sort !== "pct") { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("タンパク質 約" + it.protein_pct + "%")); }
+  else if (!it.protein_pct) { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("含有率：未確認")); }
+  else { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("1食 ¥" + fmtServing(perServing(it)))); }
   deal.appendChild(sub);
   if (!big) {
     var a0 = h("a", "go", "見る"); setLink(a0, it); deal.appendChild(a0);
@@ -262,22 +253,29 @@ function render() {
 
   var items = DATA.items.filter(function (it) { return state.group === "すべて" || it.group === state.group; });
 
+  var known = items.filter(function (it) { return it.protein_pct; }).length;
+  var minKg = items.length ? Math.min.apply(null, items.map(function (it) { return it.per_kg; })) : 0;
+  var st = $("stats"); st.innerHTML = "";
+  [[items.length, "掲載商品"], [known, "含有率を確認"], ["¥" + yen(Math.round(minKg)), "1kg最安（掲載内）"]].forEach(function (x) {
+    var d = h("div", "stat"); d.appendChild(h("b", null, String(x[0]))); d.appendChild(h("span", null, x[1])); st.appendChild(d);
+  });
   var box = $("picksBox"); box.innerHTML = "";
   if (items.length >= 3) {
-    var hh = h("h2", null, "いま買うなら"); hh.appendChild(h("small", null, "このページの商品の中から"));
+    var hh = h("h2", null, "データで選ぶ3商品"); hh.appendChild(h("small", null, "このページの商品の中から"));
     box.appendChild(hh);
     var ul = h("ul", "picks");
     pickThree(items).forEach(function (p) { ul.appendChild(card(p.it, p.labels, true)); });
     box.appendChild(ul);
   }
 
-  var list = items.filter(function (it) { return state.sort !== "protein" || it.per_kg_protein; });
+  var list = items.filter(function (it) { return state.sort === "pct" ? it.protein_pct : state.sort === "protein" ? it.per_kg_protein : true; });
   list.sort(function (a, b) {
     if (state.sort === "review") return (b.review_count || 0) - (a.review_count || 0);
+    if (state.sort === "pct") return b.protein_pct - a.protein_pct || (b.review_count||0) - (a.review_count||0);
     if (state.sort === "protein") return a.per_kg_protein - b.per_kg_protein;
     return a.per_kg - b.per_kg;
   });
-  $("count").textContent = list.length + "件" + (state.sort === "protein" ? "（含有率を確認できた商品のみ）" : "");
+  $("count").textContent = list.length + "件" + (state.sort === "pct" || state.sort === "protein" ? "（含有率を確認できた商品のみ）" : "");
   var ul2 = $("list"); ul2.innerHTML = "";
   if (!list.length) { ul2.appendChild(h("li", "empty", "この条件に合う商品はありません。種類や並び順を変えてみてください。")); return; }
   list.forEach(function (it) { ul2.appendChild(card(it, null, false)); });
