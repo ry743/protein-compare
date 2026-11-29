@@ -1,0 +1,9 @@
+{
+ "updated": "サンプル",
+ "sample": true,
+ "items": [
+  { "name": "サンプルA ホエイプロテイン 3kg", "shop": "サンプルショップ", "price": 6000, "grams": 3000, "per_kg": 2000, "group": "ホエイ", "url": "#", "review_avg": 4.5, "review_count": 1200, "code": "sample-a" },
+  { "name": "サンプルB ソイプロテイン 1kg", "shop": "サンプルショップ", "price": 3200, "grams": 1000, "per_kg": 3200, "group": "ソイ", "url": "#", "review_avg": 4.3, "review_count": 800, "code": "sample-b" },
+  { "name": "サンプルC WPI プロテイン 1kg", "shop": "サンプルショップ", "price": 5500, "grams": 1000, "per_kg": 5500, "group": "WPI", "url": "#", "review_avg": 4.6, "review_count": 300, "code": "sample-c" }
+ ]
+}
