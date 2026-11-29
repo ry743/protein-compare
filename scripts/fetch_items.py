@@ -36,6 +36,7 @@ EXCLUDE_WORDS = [
     "プロテインバー", "シェイカー", "ボトル", "スプーン", "ドリンク", "飲料", "グミ",
     "ペット", "犬用", "猫用", "BCAA", "EAA", "クレアチン", "マルトデキストリン",
     "ラーメン", "パスタ", "スナック", "パンケーキ", "ホットケーキ",
+    "ゲイナー", "ウェイトゲイン", "ウエイトゲイン", "マスゲイン",  # 増量用（炭水化物が多い）
 ]
 WEIGHT_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(kg|キロ|g)", re.IGNORECASE)
 MULTI_RE = re.compile(r"[×x✕*]\s*\d+|\d+\s*(個|袋|本|セット|パック|缶|箱)|セット|まとめ買い")
@@ -67,10 +68,24 @@ def is_target(name):
     return not any(w.lower() in n.lower() for w in EXCLUDE_WORDS)
 
 
+def classify(name, fallback):
+    """検索キーワードではなく、商品名から種類を決める。"""
+    n = norm(name).lower()
+    has_whey = any(w in n for w in ("ホエイ", "ホェイ", "wpc", "wpi", "アイソレート"))
+    if ("ソイ" in n or "大豆" in n) and not has_whey:
+        return "ソイ"
+    if "wpi" in n or "アイソレート" in n:
+        return "WPI"
+    if has_whey:
+        return "ホエイ"
+    return "その他"
+
+
 def build_item(hit, group):
     name = hit.get("name", "")
     if not is_target(name):
         return None
+    group = classify(name, group)
     grams = parse_grams(name)
     price = hit.get("price")
     if not grams or not isinstance(price, int) or price <= 0:
