@@ -64,6 +64,7 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 7.4vw
 .stamp { display: inline-block; font-size: 12px; font-weight: 900; color: var(--stamp); border: 2px solid var(--stamp); padding: 0 6px; margin-left: 6px; transform: rotate(-3deg); }
 .empty { padding: 18px; color: var(--muted); }
 .notes { margin-top: 24px; font-size: 12.5px; color: var(--muted); }
+.credit { margin: 20px 0 0; font-size: 14px; }
 .notes li { margin-bottom: 4px; }
 button:focus-visible, a:focus-visible { outline: 3px solid var(--stamp); outline-offset: 2px; }
 </style>
@@ -72,7 +73,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--stamp); outline
 <div class="wrap">
   <span class="pr">広告を含みます</span>
   <h1>プロテイン<br>1kg単価ランキング</h1>
-  <p class="lead">楽天市場の価格から、1kgあたりの値段で安い順に並べます。毎朝6時ごろに自動で更新されます。</p>
+  <p class="lead">Yahoo!ショッピングの価格から、1kgあたりの値段で安い順に並べます。毎朝6時ごろに自動で更新されます。</p>
 
   <div class="controls">
     <div class="row"><span class="lab">種類</span><div class="seg" id="fGroup"></div></div>
@@ -86,10 +87,14 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--stamp); outline
   <ul class="notes">
     <li>1kgあたりの値段は、商品名に書かれた容量から計算しています。複数個セットや、容量が読み取れない商品は表示していません。</li>
     <li>タンパク質の含有率は反映していません。同じ重さでも、含有量は商品で違います。購入前に商品ページの成分表示を確認してください。</li>
-    <li>価格は取得した時点のものです。送料やポイントは含みません。最新の価格と在庫は、楽天市場の商品ページで確認してください。</li>
+    <li>価格は取得した時点のものです。送料やポイントは含みません。最新の価格と在庫は、Yahoo!ショッピングの商品ページで確認してください。</li>
     <li>このページは広告（アフィリエイトリンク）を含みます。リンク経由で購入されると、運営者に報酬が入ります。</li>
-    <li><a href="https://webservice.rakuten.co.jp/" target="_blank" rel="noopener">Supported by Rakuten Developers</a></li>
   </ul>
+  <p class="credit">
+<!-- Begin Yahoo! JAPAN Web Services Attribution Snippet -->
+<span style="margin:15px 15px 15px 15px"><a href="https://developer.yahoo.co.jp/sitemap/">Webサービス by Yahoo! JAPAN</a></span>
+<!-- End Yahoo! JAPAN Web Services Attribution Snippet -->
+  </p>
 </div>
 
 <script>
@@ -145,7 +150,7 @@ function render() {
     if (it.review_count) { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("レビュー " + Number(it.review_count).toLocaleString("ja-JP") + "件")); }
     figs.appendChild(sub);
     body.appendChild(figs);
-    var a = h("a", "go", "楽天市場で見る");
+    var a = h("a", "go", "Yahoo!ショッピングで見る");
     if (it.url && it.url !== "#") { a.href = it.url; a.target = "_blank"; a.rel = "noopener sponsored"; } else { a.setAttribute("aria-disabled", "true"); }
     body.appendChild(a);
     li.appendChild(body);
