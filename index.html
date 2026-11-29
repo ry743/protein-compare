@@ -51,8 +51,8 @@ h1 em { font-style: normal; color: var(--cta); }
 .chips button { flex: none; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; color: var(--ink); background: var(--soft); border: 0; border-radius: 999px; padding: 0 14px; min-height: 38px; }
 .chips button[aria-pressed="true"] { background: var(--cta); color: var(--cta-ink); font-weight: 900; }
 
-h2 { font-size: 17px; font-weight: 900; margin: 0 0 12px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-h2 small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
+h2 { font-size: 20px; line-height: 1.4; font-weight: 900; margin: 0 0 12px; text-wrap: balance; }
+h2 small { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: var(--muted); }
 .picks { display: flex; flex-direction: column; gap: 14px; margin: 0 0 30px; padding: 0; list-style: none; }
 
 .card { background: var(--card); border-radius: 14px; padding: 14px; }
@@ -112,7 +112,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
     <div class="row"><span class="lab">種類</span><div class="chips" id="fGroup"></div></div>
   </div>
 
-  <h2>すべての商品 <small id="count"></small></h2>
+  <h2>すべての商品（1食30gあたりの安い順）<small id="count"></small></h2>
   <ul class="list" id="list"></ul>
 
   <details>
@@ -271,7 +271,7 @@ function render() {
     if (state.sort === "protein") return a.per_kg_protein - b.per_kg_protein;
     return a.per_kg - b.per_kg;
   });
-  $("count").textContent = list.length + "件" + "（1食30gあたりの安い順）";
+  $("count").textContent = list.length + "件";
   var ul2 = $("list"); ul2.innerHTML = "";
   if (!list.length) { ul2.appendChild(h("li", "empty", state.q ? "「" + state.q + "」に合う商品はありません。別の言葉で探してみてください。" : "この条件に合う商品はありません。種類を変えてみてください。")); return; }
   list.forEach(function (it) { ul2.appendChild(card(it, null, false)); });
