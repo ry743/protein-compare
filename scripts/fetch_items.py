@@ -48,8 +48,12 @@ PROTEIN_WORD = r"(?:たんぱく質|タンパク質|蛋白質)"
 PCT_RE = re.compile(PROTEIN_WORD + r"\s*(?:含有率|含有量|含有|純度)\s*[:：]?\s*(?:約|およそ)?\s*(\d{2,3}(?:\.\d+)?)\s*%")
 # 例: 「1食(30g)あたり … たんぱく質 24.0g」
 SERVING_RE = re.compile(r"1\s*(?:食|回|杯|スクープ|袋)(?:分|あたり|当たり|当り)?\s*[（(]?\s*(?:約)?\s*(\d+(?:\.\d+)?)\s*g")
-PROTEIN_G_RE = re.compile(PROTEIN_WORD + r"\s*[:：]?\s*(?:約)?\s*(\d+(?:\.\d+)?)\s*g")
+LEADER = r"[\s:：・…\.．]*"   # 「たんぱく質・・・・74.4g」のような点線や空白
+PROTEIN_G_RE = re.compile(PROTEIN_WORD + LEADER + r"(?:約)?\s*(\d+(?:\.\d+)?)\s*g")
+# 例: 「100gあたり … エネルギー396kcal たんぱく質 74.4g」（100g中のg数 = 含有率%）
+PER100_RE = re.compile(r"100\s*g\s*(?:当たり|あたり|当り|中|換算)?[^。]{0,80}?" + PROTEIN_WORD + LEADER + r"(?:約)?\s*(\d+(?:\.\d+)?)\s*g")
 PCT_MIN, PCT_MAX = 20.0, 98.0
+PER100_MIN = 50.0   # 100gあたり50g未満は、1食分の表示と区別できないので採用しない
 
 
 def norm(s):
@@ -104,7 +108,13 @@ def extract_protein_pct(text):
         return pcts.pop()
     if len(pcts) > 1:
         return None
-    servings = {float(m) for m in SERVING_RE.findall(t)}
+    per100 = {float(m) for m in PER100_RE.findall(t)}
+    per100 = {p for p in per100 if PER100_MIN <= p <= PCT_MAX}
+    if len(per100) == 1:
+        return per100.pop()
+    if len(per100) > 1:
+        return None
+    servings ={float(m) for m in SERVING_RE.findall(t)}
     proteins = {float(m) for m in PROTEIN_G_RE.findall(t)}
     if len(servings) == 1 and len(proteins) == 1:
         s, p = servings.pop(), proteins.pop()
