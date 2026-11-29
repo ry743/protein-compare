@@ -95,10 +95,11 @@ h2 small { margin-left: auto; white-space: nowrap; font-size: 13px; font-weight:
 .list .go { margin-top: 0; min-height: 42px; padding: 0 16px; font-size: 14px; flex: none; }
 .empty { background: var(--card); border-radius: 14px; padding: 18px; color: var(--muted); }
 
-.more { margin-top: 30px; }
-.more ul { margin: 0; padding-left: 1.2em; }
-.more li { margin-bottom: 6px; }
-.more a, .credit a { color: var(--cta); }
+.credit a, details.first a { color: var(--cta); }
+details.first { margin: 0 0 14px; font-size: 14.5px; }
+details.first summary { font-size: 15px; }
+details.first ul { margin: 10px 0 0; padding-left: 1.2em; }
+details.first li { margin-bottom: 8px; }
 details { margin-top: 30px; background: var(--card); border-radius: 14px; padding: 12px 14px; font-size: 13px; color: var(--muted); }
 summary { cursor: pointer; font-weight: 700; color: var(--ink); font-size: 14px; }
 details ul { margin: 10px 0 0; padding-left: 1.2em; }
@@ -115,6 +116,11 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
   <p class="sitejp">プロテインリサーチ</p>
   <p class="ad">このページは広告（アフィリエイトリンク）を含みます。</p>
 
+  <details class="first">
+    <summary>プロテインがはじめての方へ</summary>
+    <ul><li><a href="guide-types.html">ホエイ・ソイ・WPIの違い</a></li><li><a href="guide-choose.html">プロテインの選び方：価格・含有率・レビューの見方</a></li></ul>
+  </details>
+
   <div class="panel">
     <div class="searchrow"><input id="q" type="search" placeholder="商品名で検索（例：ザバス、ソイ、チョコ）" autocomplete="off" enterkeyhint="search" aria-label="商品名で検索"></div>
     <div class="row"><span class="lab">種類</span><div class="chips" id="fGroup"></div></div>
@@ -123,7 +129,6 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
   <h2><span>すべての商品<br>（1食30gあたりの安い順）</span><small id="count"></small></h2>
   <ul class="list" id="list"></ul>
 
-  <nav class="more" aria-label="関連ページ"><h2>プロテインを選ぶ前に</h2><ul><li><a href="guide-types.html">ホエイ・ソイ・WPIの違い</a></li><li><a href="guide-choose.html">プロテインの選び方：価格・含有率・レビューの見方</a></li></ul></nav>
   <details>
     <summary>このページの見方と注意</summary>
     <ul>
