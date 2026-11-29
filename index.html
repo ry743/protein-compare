@@ -34,6 +34,15 @@ h1 em { font-style: normal; color: var(--cta); }
 .ad { margin: 0 0 20px; font-size: 12.5px; color: var(--muted); }
 
 .panel { background: var(--card); border-radius: 14px; padding: 6px 14px; margin-bottom: 26px; }
+.searchrow { padding: 10px 0 4px; }
+#q { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: var(--soft); border: 1px solid var(--line); border-radius: 10px; min-height: 46px; padding: 0 14px; }
+#q::placeholder { color: var(--muted); }
+#q:focus { outline: 2px solid var(--cta); outline-offset: 1px; }
+.card { position: relative; }
+.title a { color: inherit; text-decoration: none; }
+.title a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.card:has(.title a[href]):hover { background: var(--soft); }
+.go { position: relative; z-index: 1; }
 .row { display: flex; align-items: center; gap: 12px; padding: 9px 0; }
 .row + .row { border-top: 1px solid var(--line); }
 .lab { flex: none; width: 3.6em; font-size: 12.5px; font-weight: 700; color: var(--muted); }
@@ -99,6 +108,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
   <p class="ad">このページは広告（アフィリエイトリンク）を含みます。</p>
 
   <div class="panel">
+    <div class="searchrow"><input id="q" type="search" placeholder="商品名で検索（例：ザバス、ソイ、チョコ）" autocomplete="off" enterkeyhint="search" aria-label="商品名で検索"></div>
     <div class="row"><span class="lab">種類</span><div class="chips" id="fGroup"></div></div>
   </div>
 
@@ -127,11 +137,12 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 var GROUPS = ["すべて", "ホエイ", "ソイ", "WPI"];
 var SERVINGS = [20, 30, 40];
 var SORTS = [{ id: "pct", label: "タンパク質含有率が高い順" }, { id: "review", label: "レビューが多い順" }, { id: "cheap", label: "1食が安い順" }, { id: "protein", label: "タンパク質あたりが安い順" }];
-var state = { group: "すべて", serving: 30, sort: "cheap" };
+var state = { q: "", group: "すべて", serving: 30, sort: "cheap" };
 var DATA = { items: [], updated: "", sample: false };
 
 function $(id) { return document.getElementById(id); }
 function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function norm(t) { return String(t || "").normalize("NFKC").toLowerCase().replace(/[\u30a1-\u30f6]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 96); }).replace(/\s+/g, " ").trim(); }
 function yen(n) { return Number(n).toLocaleString("ja-JP"); }
 function fmtGrams(g) { return g >= 1000 ? (g / 1000) + "kg" : g + "g"; }
 function perServing(it) { return it.per_kg * state.serving / 1000; }
@@ -184,7 +195,7 @@ function card(it, labels, big) {
     body.appendChild(im);
   }
   var info = h("div", "info");
-  info.appendChild(h("p", "title", clean(it.name)));
+  var tp = h("p", "title"); var ta = h("a", null, clean(it.name)); setLink(ta, it); tp.appendChild(ta); info.appendChild(tp);
   var meta = h("p", "meta");
   var st = stars(it);
   if (st) { meta.appendChild(st); meta.appendChild(document.createTextNode(" ・ ")); }
@@ -246,7 +257,12 @@ function render() {
   chips($("fGroup"), GROUPS, "group", function (o) { return o; });
   $("updated").textContent = DATA.updated ? "（更新：" + DATA.updated + "）" : "";
 
-  var items = DATA.items.filter(function (it) { return state.group === "すべて" || it.group === state.group; });
+  var q = norm(state.q).split(" ").filter(Boolean);
+  var items = DATA.items.filter(function (it) {
+    if (state.group !== "すべて" && it.group !== state.group) return false;
+    var n = norm(it.name + " " + it.shop);
+    return q.every(function (w) { return n.indexOf(w) >= 0; });
+  });
 
   var list = items.filter(function (it) { return state.sort === "pct" ? it.protein_pct : state.sort === "protein" ? it.per_kg_protein : true; });
   list.sort(function (a, b) {
@@ -257,7 +273,7 @@ function render() {
   });
   $("count").textContent = list.length + "件" + "（1食30gあたりの安い順）";
   var ul2 = $("list"); ul2.innerHTML = "";
-  if (!list.length) { ul2.appendChild(h("li", "empty", "この条件に合う商品はありません。種類を変えてみてください。")); return; }
+  if (!list.length) { ul2.appendChild(h("li", "empty", state.q ? "「" + state.q + "」に合う商品はありません。別の言葉で探してみてください。" : "この条件に合う商品はありません。種類を変えてみてください。")); return; }
   list.forEach(function (it) { ul2.appendChild(card(it, null, false)); });
 }
 
@@ -265,6 +281,7 @@ fetch("data/items.json?t=" + Date.now())
   .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(function (d) { DATA = d; render(); })
   .catch(function () { render(); $("list").innerHTML = ""; $("list").appendChild(h("li", "empty", "データを読み込めませんでした。しばらくしてからもう一度開いてください。")); });
+$("q").addEventListener("input", function () { state.q = this.value; render(); });
 render();
 </script>
 </body>
