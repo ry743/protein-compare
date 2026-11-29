@@ -51,8 +51,8 @@ h1 em { font-style: normal; color: var(--cta); }
 .chips button { flex: none; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; color: var(--ink); background: var(--soft); border: 0; border-radius: 999px; padding: 0 14px; min-height: 38px; }
 .chips button[aria-pressed="true"] { background: var(--cta); color: var(--cta-ink); font-weight: 900; }
 
-h2 { font-size: 20px; line-height: 1.4; font-weight: 900; margin: 0 0 12px; text-wrap: balance; }
-h2 small { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: var(--muted); }
+h2 { font-size: 20px; line-height: 1.4; font-weight: 900; margin: 0 0 12px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; }
+h2 small { margin-left: auto; white-space: nowrap; font-size: 13px; font-weight: 400; color: var(--muted); }
 .picks { display: flex; flex-direction: column; gap: 14px; margin: 0 0 30px; padding: 0; list-style: none; }
 
 .card { background: var(--card); border-radius: 14px; padding: 14px; }
