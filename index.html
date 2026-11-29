@@ -61,8 +61,12 @@ h2 small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
 .big .u { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
 .big b { font-family: var(--score); font-weight: 700; font-size: 44px; letter-spacing: .01em; font-variant-numeric: tabular-nums; }
 .big b i { font-style: normal; font-size: 24px; margin-right: 2px; }
-.sub { text-align: right; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.5; }
-.sub strong { color: var(--ink); font-weight: 700; }
+.sub { text-align: right; font-size: 14.5px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.5; }
+.pro { order: 9; flex: 0 0 100%; margin-top: 2px; padding: 8px 10px; border-radius: 8px; background: var(--soft); font-size: 15px; font-weight: 900; color: var(--cta); }
+.pro.none { color: var(--muted); font-weight: 700; }
+.big .u { white-space: nowrap; }
+.deal { flex-wrap: wrap; }
+.sub strong { color: var(--ink); font-weight: 900; font-size: 20px; }
 .go { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 12px; min-height: 48px; border-radius: 10px; background: var(--cta); color: var(--cta-ink); font-weight: 900; font-size: 15px; text-decoration: none; }
 .go::after { content: "›"; font-size: 20px; line-height: 1; }
 .go[aria-disabled="true"] { opacity: .4; pointer-events: none; }
@@ -93,15 +97,10 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
   <p class="sitejp">プロテインリサーチ</p>
   <p class="lead">筋肉をつけたい人も、健康のために摂りたい人も。Yahoo!ショッピングの人気プロテインを、価格・タンパク質含有率・レビューで比べます。毎朝6時ごろ自動更新。<span id="updated"></span></p>
   <p class="ad">このページは広告（アフィリエイトリンク）を含みます。</p>
-  <div class="stats" id="stats"></div>
 
   <div class="panel">
     <div class="row"><span class="lab">種類</span><div class="chips" id="fGroup"></div></div>
-    <div class="row"><span class="lab">1食の量</span><div class="chips" id="fServing"></div></div>
-    <div class="row"><span class="lab">並び順</span><div class="chips" id="fSort"></div></div>
   </div>
-
-  <div id="picksBox"></div>
 
   <h2>すべての商品 <small id="count"></small></h2>
   <ul class="list" id="list"></ul>
@@ -128,7 +127,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 var GROUPS = ["すべて", "ホエイ", "ソイ", "WPI"];
 var SERVINGS = [20, 30, 40];
 var SORTS = [{ id: "pct", label: "タンパク質含有率が高い順" }, { id: "review", label: "レビューが多い順" }, { id: "cheap", label: "1食が安い順" }, { id: "protein", label: "タンパク質あたりが安い順" }];
-var state = { group: "すべて", serving: 30, sort: "review" };
+var state = { group: "すべて", serving: 30, sort: "cheap" };
 var DATA = { items: [], updated: "", sample: false };
 
 function $(id) { return document.getElementById(id); }
@@ -207,10 +206,8 @@ function card(it, labels, big) {
   var strong = h("strong", null, "¥" + yen(it.price));
   sub.appendChild(strong);
   sub.appendChild(document.createTextNode(" ／ " + fmtGrams(it.grams)));
-  if (it.protein_pct && state.sort !== "pct") { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("タンパク質 約" + it.protein_pct + "%")); }
-  else if (!it.protein_pct) { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("含有率：未確認")); }
-  else { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("1食 ¥" + fmtServing(perServing(it)))); }
   deal.appendChild(sub);
+  deal.appendChild(h("div", "pro" + (it.protein_pct ? "" : " none"), it.protein_pct ? "タンパク質含有率 約" + it.protein_pct + "%" : "タンパク質含有率：未確認"));
   if (!big) {
     var a0 = h("a", "go", "見る"); setLink(a0, it); deal.appendChild(a0);
   }
@@ -247,26 +244,9 @@ function pickThree(items) {
 
 function render() {
   chips($("fGroup"), GROUPS, "group", function (o) { return o; });
-  chips($("fServing"), SERVINGS, "serving", function (o) { return o + "g"; });
-  chips($("fSort"), SORTS, "sort", function (o) { return o.label; });
   $("updated").textContent = DATA.updated ? "（更新：" + DATA.updated + "）" : "";
 
   var items = DATA.items.filter(function (it) { return state.group === "すべて" || it.group === state.group; });
-
-  var known = items.filter(function (it) { return it.protein_pct; }).length;
-  var minKg = items.length ? Math.min.apply(null, items.map(function (it) { return it.per_kg; })) : 0;
-  var st = $("stats"); st.innerHTML = "";
-  [[items.length, "掲載商品"], [known, "含有率を確認"], ["¥" + yen(Math.round(minKg)), "1kg最安（掲載内）"]].forEach(function (x) {
-    var d = h("div", "stat"); d.appendChild(h("b", null, String(x[0]))); d.appendChild(h("span", null, x[1])); st.appendChild(d);
-  });
-  var box = $("picksBox"); box.innerHTML = "";
-  if (items.length >= 3) {
-    var hh = h("h2", null, "データで選ぶ3商品"); hh.appendChild(h("small", null, "このページの商品の中から"));
-    box.appendChild(hh);
-    var ul = h("ul", "picks");
-    pickThree(items).forEach(function (p) { ul.appendChild(card(p.it, p.labels, true)); });
-    box.appendChild(ul);
-  }
 
   var list = items.filter(function (it) { return state.sort === "pct" ? it.protein_pct : state.sort === "protein" ? it.per_kg_protein : true; });
   list.sort(function (a, b) {
@@ -275,9 +255,9 @@ function render() {
     if (state.sort === "protein") return a.per_kg_protein - b.per_kg_protein;
     return a.per_kg - b.per_kg;
   });
-  $("count").textContent = list.length + "件" + (state.sort === "pct" || state.sort === "protein" ? "（含有率を確認できた商品のみ）" : "");
+  $("count").textContent = list.length + "件" + "（1食30gあたりの安い順）";
   var ul2 = $("list"); ul2.innerHTML = "";
-  if (!list.length) { ul2.appendChild(h("li", "empty", "この条件に合う商品はありません。種類や並び順を変えてみてください。")); return; }
+  if (!list.length) { ul2.appendChild(h("li", "empty", "この条件に合う商品はありません。種類を変えてみてください。")); return; }
   list.forEach(function (it) { ul2.appendChild(card(it, null, false)); });
 }
 
