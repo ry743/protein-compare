@@ -3,98 +3,132 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>プロテイン1kg単価ランキング</title>
+<title>プロテイン1食いくら</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: a Japanese nutrition-facts label (栄養成分表示). Black rules, tabular numbers, the per-kg price as the bold figure. */
+/* Layout idea: a gym scoreboard. Price per serving is the big condensed number; three "picks" up top, a compact list below. */
 :root {
-  --bg: #f4f4f1;
+  --bg: #eceef1;
   --card: #ffffff;
-  --ink: #141414;
-  --muted: #5e5e5a;
-  --line: #141414;
-  --soft: #d9d9d3;
-  --stamp: #d6361f;
-  --display: "Dela Gothic One", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --ink: #101820;
+  --muted: #5d6874;
+  --line: #dde1e6;
+  --cta: #f0561a;
+  --cta-ink: #ffffff;
+  --star: #d98a00;
+  --soft: #f4f5f7;
+  --score: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
   --body: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #131312; --card: #1d1d1b; --ink: #f1f1ec; --muted: #a3a39c; --line: #f1f1ec; --soft: #3a3a36; --stamp: #ff6a52;
+    --bg: #0f141a; --card: #182029; --ink: #f1f4f7; --muted: #9aa6b2; --line: #2a343f;
+    --cta: #ff7a3d; --cta-ink: #1b0f08; --star: #f0b429; --soft: #1f2933;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #131312; --card: #1d1d1b; --ink: #f1f1ec; --muted: #a3a39c; --line: #f1f1ec; --soft: #3a3a36; --stamp: #ff6a52;
+  --bg: #0f141a; --card: #182029; --ink: #f1f4f7; --muted: #9aa6b2; --line: #2a343f;
+  --cta: #ff7a3d; --cta-ink: #1b0f08; --star: #f0b429; --soft: #1f2933;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.6; -webkit-text-size-adjust: 100%; }
-.wrap { max-width: 640px; margin: 0 auto; padding: 24px 16px 56px; }
-h1 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 7.4vw, 36px); line-height: 1.25; margin: 0 0 8px; text-wrap: balance; }
-.lead { margin: 0 0 18px; color: var(--muted); font-size: 14.5px; }
-.pr { font-size: 12.5px; border: 1px solid var(--line); border-radius: 4px; display: inline-block; padding: 0 8px; margin-bottom: 14px; }
+.wrap { max-width: 680px; margin: 0 auto; padding: 22px 16px 56px; }
 
-.controls { border: 2px solid var(--line); background: var(--card); padding: 12px 14px; margin-bottom: 18px; display: flex; flex-direction: column; gap: 10px; }
-.row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.lab { font-size: 12.5px; font-weight: 700; width: 4em; flex: none; }
-.seg { display: flex; flex-wrap: wrap; gap: 6px; }
-.seg button { font: inherit; font-size: 14px; cursor: pointer; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 0; padding: 4px 13px; min-height: 38px; }
-.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 700; }
+.eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; color: var(--muted); }
+.pr { font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--muted); border: 1px solid var(--muted); border-radius: 3px; padding: 0 5px; line-height: 1.5; }
+h1 { font-size: clamp(32px, 9.5vw, 46px); font-weight: 900; line-height: 1.2; margin: 0 0 10px; letter-spacing: -.01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--cta); }
+.lead { margin: 0 0 6px; color: var(--muted); font-size: 14.5px; }
+.ad { margin: 0 0 20px; font-size: 12.5px; color: var(--muted); }
 
-.sample { border: 2px dashed var(--stamp); color: var(--stamp); padding: 8px 12px; margin-bottom: 14px; font-size: 13.5px; font-weight: 700; }
-.meta { display: flex; justify-content: space-between; gap: 8px; font-size: 12.5px; color: var(--muted); border-bottom: 3px solid var(--line); padding-bottom: 4px; }
-.list { list-style: none; margin: 0; padding: 0; background: var(--card); border: 2px solid var(--line); border-top: 0; }
-.item { display: grid; grid-template-columns: 2.2em 1fr; column-gap: 10px; padding: 14px; border-bottom: 1px solid var(--soft); }
-.item:last-child { border-bottom: 0; }
-.rank { font-family: var(--display); font-size: 22px; line-height: 1.1; font-variant-numeric: tabular-nums; }
-.item:first-child .rank { color: var(--stamp); }
-.name { font-weight: 700; font-size: 15px; line-height: 1.45; margin: 0 0 2px; overflow-wrap: anywhere; }
-.shop { font-size: 12.5px; color: var(--muted); margin: 0; }
-.top { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 8px; }
-.thumb { flex: none; width: 72px; height: 72px; object-fit: contain; background: #fff; border: 1px solid var(--soft); }
-.info { min-width: 0; }
-.pro { margin: 0 0 8px; font-size: 12.5px; color: var(--muted); }
-.figs { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
-.per { font-size: 12px; color: var(--muted); }
-.per b { display: block; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.1; color: var(--ink); font-variant-numeric: tabular-nums; }
-.sub { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
-.go { display: inline-flex; align-items: center; min-height: 40px; margin-top: 10px; padding: 0 16px; font-weight: 700; font-size: 14px; color: var(--bg); background: var(--ink); text-decoration: none; }
+.panel { background: var(--card); border-radius: 14px; padding: 6px 14px; margin-bottom: 26px; }
+.row { display: flex; align-items: center; gap: 12px; padding: 9px 0; }
+.row + .row { border-top: 1px solid var(--line); }
+.lab { flex: none; width: 3.6em; font-size: 12.5px; font-weight: 700; color: var(--muted); }
+.chips { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chips button { flex: none; font: inherit; font-size: 14px; font-weight: 500; cursor: pointer; color: var(--ink); background: var(--soft); border: 0; border-radius: 999px; padding: 0 14px; min-height: 38px; }
+.chips button[aria-pressed="true"] { background: var(--ink); color: var(--card); font-weight: 700; }
+
+h2 { font-size: 17px; font-weight: 900; margin: 0 0 12px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+h2 small { font-size: 12.5px; font-weight: 400; color: var(--muted); }
+.picks { display: flex; flex-direction: column; gap: 14px; margin: 0 0 30px; padding: 0; list-style: none; }
+
+.card { background: var(--card); border-radius: 14px; padding: 14px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.tag { font-size: 12px; font-weight: 700; background: var(--ink); color: var(--card); border-radius: 4px; padding: 1px 8px; }
+.tag.kind { background: var(--soft); color: var(--muted); font-weight: 500; }
+.body { display: flex; gap: 14px; align-items: flex-start; }
+.thumb { flex: none; width: 96px; height: 96px; object-fit: contain; background: #fff; border-radius: 10px; border: 1px solid var(--line); }
+.info { min-width: 0; flex: 1; }
+.title { margin: 0 0 4px; font-size: 14.5px; font-weight: 700; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.meta { margin: 0; font-size: 12.5px; color: var(--muted); }
+.stars { color: var(--star); font-weight: 700; }
+.deal { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.big { line-height: 1; }
+.big .u { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+.big b { font-family: var(--score); font-weight: 700; font-size: 44px; letter-spacing: .01em; font-variant-numeric: tabular-nums; }
+.big b i { font-style: normal; font-size: 24px; margin-right: 2px; }
+.sub { text-align: right; font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.5; }
+.sub strong { color: var(--ink); font-weight: 700; }
+.go { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 12px; min-height: 48px; border-radius: 10px; background: var(--cta); color: var(--cta-ink); font-weight: 900; font-size: 15px; text-decoration: none; }
+.go::after { content: "›"; font-size: 20px; line-height: 1; }
 .go[aria-disabled="true"] { opacity: .4; pointer-events: none; }
-.stamp { display: inline-block; font-size: 12px; font-weight: 900; color: var(--stamp); border: 2px solid var(--stamp); padding: 0 6px; margin-left: 6px; transform: rotate(-3deg); }
-.empty { padding: 18px; color: var(--muted); }
-.notes { margin-top: 24px; font-size: 12.5px; color: var(--muted); }
-.credit { margin: 20px 0 0; font-size: 14px; }
-.notes li { margin-bottom: 4px; }
-button:focus-visible, a:focus-visible { outline: 3px solid var(--stamp); outline-offset: 2px; }
+.note { margin: 8px 0 0; font-size: 11.5px; color: var(--muted); text-align: center; }
+
+.list { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.list .card { padding: 12px; }
+.list .thumb { width: 72px; height: 72px; }
+.list .big b { font-size: 34px; }
+.list .big b i { font-size: 19px; }
+.list .deal { margin-top: 10px; padding-top: 10px; }
+.list .go { margin-top: 0; min-height: 42px; padding: 0 16px; font-size: 14px; flex: none; }
+.empty { background: var(--card); border-radius: 14px; padding: 18px; color: var(--muted); }
+
+details { margin-top: 30px; background: var(--card); border-radius: 14px; padding: 12px 14px; font-size: 13px; color: var(--muted); }
+summary { cursor: pointer; font-weight: 700; color: var(--ink); font-size: 14px; }
+details ul { margin: 10px 0 0; padding-left: 1.2em; }
+details li { margin-bottom: 5px; }
+.credit { margin: 18px 0 0; font-size: 14px; }
+button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid var(--cta); outline-offset: 2px; }
+@media (min-width: 560px) { .picks { display: grid; grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <span class="pr">広告を含みます</span>
-  <h1>プロテイン<br>1kg単価ランキング</h1>
-  <p class="lead">Yahoo!ショッピングの価格から、1kgあたりの値段で安い順に並べます。毎朝6時ごろに自動で更新されます。</p>
+  <p class="eyebrow"><span class="pr">PR</span>プロテイン価格ガイド</p>
+  <h1>プロテイン、<br>1食 <em>いくら</em>？</h1>
+  <p class="lead">Yahoo!ショッピングで人気の商品を、1食あたりの値段で比べました。毎朝6時ごろに更新します。<span id="updated"></span></p>
+  <p class="ad">このページは広告（アフィリエイトリンク）を含みます。</p>
 
-  <div class="controls">
-    <div class="row"><span class="lab">種類</span><div class="seg" id="fGroup"></div></div>
-    <div class="row"><span class="lab">並び順</span><div class="seg" id="fSort"></div></div>
+  <div class="panel">
+    <div class="row"><span class="lab">種類</span><div class="chips" id="fGroup"></div></div>
+    <div class="row"><span class="lab">1食の量</span><div class="chips" id="fServing"></div></div>
+    <div class="row"><span class="lab">並び順</span><div class="chips" id="fSort"></div></div>
   </div>
 
-  <div id="sampleBox"></div>
-  <div class="meta"><span id="count"></span><span id="updated"></span></div>
-  <ol class="list" id="list"></ol>
+  <div id="picksBox"></div>
 
-  <ul class="notes">
-    <li>1kgあたりの値段は、商品名に書かれた容量から計算しています。複数個セットや、容量が読み取れない商品は表示していません。</li>
-    <li>タンパク質の含有率は、商品説明の文章から機械的に読み取っています。読み取れない商品は「読み取れませんでした」と表示し、読み取りを誤ることもあります。同じ重さでも含有量は商品で違うので、購入前に商品ページの成分表示を確認してください。</li>
-    <li>商品画像と商品情報は、Yahoo!ショッピングから取得しています。</li>
-    <li>価格は取得した時点のものです。送料やポイントは含みません。最新の価格と在庫は、Yahoo!ショッピングの商品ページで確認してください。</li>
-    <li>このページは広告（アフィリエイトリンク）を含みます。リンク経由で購入されると、運営者に報酬が入ります。</li>
-  </ul>
+  <h2>すべての商品 <small id="count"></small></h2>
+  <ul class="list" id="list"></ul>
+
+  <details>
+    <summary>このページの見方と注意</summary>
+    <ul>
+      <li>「1食」の値段は、1kgあたりの値段を、選んだ1食の量（初期設定は30g）に直して計算しています。</li>
+      <li>1kgあたりの値段は、商品名に書かれた容量から計算しています。複数個セットや、容量が読み取れない商品は載せていません。</li>
+      <li>タンパク質の含有率は、商品説明の文章から機械的に読み取っています。読み取れた商品だけ表示していて、誤りがあることもあります。購入前に商品ページの成分表示を確認してください。</li>
+      <li>価格は取得した時点のものです。送料やポイントは含みません。最新の価格と在庫は、Yahoo!ショッピングの商品ページで確認してください。</li>
+      <li>「いちばん安い」などの表示は、このページに載っている商品のなかでの比較です。市場全体の最安ではありません。</li>
+      <li>リンク経由で購入されると、運営者に報酬が入ることがあります。商品の順位や選び方に、報酬の額は関係していません。</li>
+    </ul>
+  </details>
   <p class="credit">
 <!-- Begin Yahoo! JAPAN Web Services Attribution Snippet -->
 <span style="margin:15px 15px 15px 15px"><a href="https://developer.yahoo.co.jp/sitemap/">Webサービス by Yahoo! JAPAN</a></span>
@@ -103,80 +137,150 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--stamp); outline
 </div>
 
 <script>
-var GROUPS = ["すべて", "ホエイ", "ソイ", "WPI", "その他"];
-var SORTS = [{ id: "per_kg", label: "1kg単価が安い順" }, { id: "protein", label: "タンパク質あたりが安い順" }, { id: "review", label: "レビュー数が多い順" }];
-var state = { group: "すべて", sort: "per_kg" };
+var GROUPS = ["すべて", "ホエイ", "ソイ", "WPI"];
+var SERVINGS = [20, 30, 40];
+var SORTS = [{ id: "cheap", label: "1食が安い順" }, { id: "protein", label: "タンパク質あたり" }, { id: "review", label: "レビューが多い順" }];
+var state = { group: "すべて", serving: 30, sort: "cheap" };
 var DATA = { items: [], updated: "", sample: false };
 
 function $(id) { return document.getElementById(id); }
 function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-function yen(n) { return "¥" + Number(n).toLocaleString("ja-JP"); }
+function yen(n) { return Number(n).toLocaleString("ja-JP"); }
 function fmtGrams(g) { return g >= 1000 ? (g / 1000) + "kg" : g + "g"; }
+function perServing(it) { return it.per_kg * state.serving / 1000; }
+function fmtServing(v) { return v < 10 ? v.toFixed(1) : String(Math.round(v)); }
 
-function seg(root, opts, key) {
+/* 商品名から、セール文句などを取り除いて読みやすくする */
+function clean(name) {
+  var s = name || "";
+  var i = s.search(/[｜|]/);
+  if (i > 0 && /ポイント|クーポン|OFF|オフ|送料無料|LINE|セール|SALE|還元|限定/i.test(s.slice(0, i))) s = s.slice(i + 1);
+  s = s.replace(/【[^】]*(送料無料|クーポン|ポイント|OFF|オフ|セール|限定|最安|ランキング|レビュー|還元|公式)[^】]*】/g, " ");
+  for (var k = 0; k < 2; k++) s = s.replace(/^(?:LINE\S*|最大\S*|ポイント\S*|クーポン\S*|\d+%\S*)\s+/, "");
+  s = s.replace(/[★☆◆◇▼▲■□●○◎]/g, " ").replace(/送料無料/g, " ").replace(/\s+/g, " ").trim();
+  return s || name;
+}
+
+function chips(root, opts, key, labelOf) {
   root.innerHTML = "";
   opts.forEach(function (o) {
-    var id = typeof o === "string" ? o : o.id, label = typeof o === "string" ? o : o.label;
-    var b = h("button", null, label); b.type = "button";
+    var id = typeof o === "object" ? o.id : o;
+    var b = h("button", null, labelOf(o)); b.type = "button";
     b.setAttribute("aria-pressed", String(state[key] === id));
     b.addEventListener("click", function () { state[key] = id; render(); });
     root.appendChild(b);
   });
 }
 
-function render() {
-  seg($("fGroup"), GROUPS, "group");
-  seg($("fSort"), SORTS, "sort");
-  $("sampleBox").innerHTML = "";
-  if (DATA.sample) $("sampleBox").appendChild(h("div", "sample", "サンプル表示です。自動取得が始まると、実際の商品に置き換わります。"));
+function stars(it) {
+  if (!it.review_count) return null;
+  var s = h("span", null);
+  var st = h("span", "stars", "★" + (it.review_avg ? Number(it.review_avg).toFixed(1) : "-"));
+  s.appendChild(st);
+  s.appendChild(document.createTextNode(" (" + yen(it.review_count) + "件)"));
+  return s;
+}
 
-  var items = DATA.items.filter(function (it) {
-    return (state.group === "すべて" || it.group === state.group) && (state.sort !== "protein" || it.per_kg_protein);
-  });
-  items.sort(function (a, b) {
+function card(it, labels, big) {
+  var li = h("li", "card");
+  if (labels && labels.length) {
+    var tags = h("div", "tags");
+    labels.forEach(function (t) { tags.appendChild(h("span", "tag", t)); });
+    tags.appendChild(h("span", "tag kind", it.group));
+    li.appendChild(tags);
+  }
+  var body = h("div", "body");
+  if (it.image) {
+    var im = h("img", "thumb"); im.src = it.image; im.alt = ""; im.loading = "lazy";
+    im.width = big ? 96 : 72; im.height = big ? 96 : 72;
+    im.addEventListener("error", function () { this.style.display = "none"; });
+    body.appendChild(im);
+  }
+  var info = h("div", "info");
+  info.appendChild(h("p", "title", clean(it.name)));
+  var meta = h("p", "meta");
+  var st = stars(it);
+  if (st) { meta.appendChild(st); meta.appendChild(document.createTextNode(" ・ ")); }
+  meta.appendChild(document.createTextNode(it.shop));
+  info.appendChild(meta);
+  body.appendChild(info);
+  li.appendChild(body);
+
+  var deal = h("div", "deal");
+  var bigp = h("div", "big");
+  var useProtein = state.sort === "protein" && it.per_kg_protein;
+  bigp.appendChild(h("span", "u", useProtein ? "タンパク質100gあたり" : "1食（" + state.serving + "g）あたり"));
+  var b = h("b"); b.appendChild(h("i", null, "¥"));
+  b.appendChild(document.createTextNode(useProtein ? yen(Math.round(it.per_kg_protein / 10)) : fmtServing(perServing(it))));
+  bigp.appendChild(b);
+  deal.appendChild(bigp);
+  var sub = h("div", "sub");
+  var strong = h("strong", null, "¥" + yen(it.price));
+  sub.appendChild(strong);
+  sub.appendChild(document.createTextNode(" ／ " + fmtGrams(it.grams)));
+  if (it.protein_pct) { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("タンパク質含有率 約" + it.protein_pct + "%")); }
+  deal.appendChild(sub);
+  if (!big) {
+    var a0 = h("a", "go", "見る"); setLink(a0, it); deal.appendChild(a0);
+  }
+  li.appendChild(deal);
+  if (big) {
+    var a = h("a", "go", "Yahoo!ショッピングで価格を見る"); setLink(a, it); li.appendChild(a);
+    li.appendChild(h("p", "note", "価格・送料・在庫は、ショップのページで確認できます"));
+  }
+  return li;
+}
+function setLink(a, it) {
+  if (it.url && it.url !== "#") { a.href = it.url; a.target = "_blank"; a.rel = "noopener sponsored"; }
+  else a.setAttribute("aria-disabled", "true");
+}
+
+/* 「いま買うなら」の3つ。条件は下のとおりで、どれもこのページの商品の中での比較 */
+function pickThree(items) {
+  var out = [];
+  function add(it, label) {
+    if (!it) return;
+    for (var i = 0; i < out.length; i++) if (out[i].it === it) { out[i].labels.push(label); return; }
+    out.push({ it: it, labels: [label] });
+  }
+  var trusted = items.filter(function (it) { return (it.review_count || 0) >= 10; });
+  var base = trusted.length ? trusted : items;
+  var cheap = base.slice().sort(function (a, b) { return a.per_kg - b.per_kg; })[0];
+  var popular = items.filter(function (it) { return (it.review_avg || 0) >= 4; }).sort(function (a, b) { return (b.review_count || 0) - (a.review_count || 0); })[0];
+  var protein = items.filter(function (it) { return it.per_kg_protein; }).sort(function (a, b) { return a.per_kg_protein - b.per_kg_protein; })[0];
+  add(cheap, "いちばん安い");
+  add(popular, "レビューがいちばん多い");
+  add(protein, "タンパク質あたりがいちばん安い");
+  return out;
+}
+
+function render() {
+  chips($("fGroup"), GROUPS, "group", function (o) { return o; });
+  chips($("fServing"), SERVINGS, "serving", function (o) { return o + "g"; });
+  chips($("fSort"), SORTS, "sort", function (o) { return o.label; });
+  $("updated").textContent = DATA.updated ? "（更新：" + DATA.updated + "）" : "";
+
+  var items = DATA.items.filter(function (it) { return state.group === "すべて" || it.group === state.group; });
+
+  var box = $("picksBox"); box.innerHTML = "";
+  if (items.length >= 3) {
+    var hh = h("h2", null, "いま買うなら"); hh.appendChild(h("small", null, "このページの商品の中から"));
+    box.appendChild(hh);
+    var ul = h("ul", "picks");
+    pickThree(items).forEach(function (p) { ul.appendChild(card(p.it, p.labels, true)); });
+    box.appendChild(ul);
+  }
+
+  var list = items.filter(function (it) { return state.sort !== "protein" || it.per_kg_protein; });
+  list.sort(function (a, b) {
     if (state.sort === "review") return (b.review_count || 0) - (a.review_count || 0);
     if (state.sort === "protein") return a.per_kg_protein - b.per_kg_protein;
     return a.per_kg - b.per_kg;
   });
-  $("count").textContent = items.length + "件";
-  $("updated").textContent = "更新：" + (DATA.updated || "−");
-
-  var list = $("list"); list.innerHTML = "";
-  if (!items.length) { list.appendChild(h("li", "empty", "この条件に合う商品はありません。")); return; }
-  items.forEach(function (it, i) {
-    var li = h("li", "item");
-    li.appendChild(h("div", "rank", String(i + 1)));
-    var body = h("div");
-    var top = h("div", "top");
-    if (it.image) {
-      var im = h("img", "thumb"); im.src = it.image; im.alt = ""; im.width = 72; im.height = 72; im.loading = "lazy";
-      im.addEventListener("error", function () { this.style.display = "none"; });
-      top.appendChild(im);
-    }
-    var info = h("div", "info");
-    var nm = h("p", "name", it.name);
-    if (i === 0 && state.sort !== "review") nm.appendChild(h("span", "stamp", "最安"));
-    info.appendChild(nm);
-    info.appendChild(h("p", "shop", it.shop));
-    top.appendChild(info);
-    body.appendChild(top);
-    body.appendChild(h("p", "pro", it.protein_pct ? "タンパク質含有率 約" + it.protein_pct + "%（商品説明より）" : "タンパク質含有率：読み取れませんでした"));
-    var figs = h("div", "figs");
-    var useProtein = state.sort === "protein" && it.per_kg_protein;
-    var per = h("div", "per", useProtein ? "タンパク質1kgあたり" : "1kgあたり");
-    per.appendChild(h("b", null, yen(useProtein ? it.per_kg_protein : it.per_kg)));
-    figs.appendChild(per);
-    var sub = h("div", "sub");
-    sub.appendChild(document.createTextNode(yen(it.price) + "／" + fmtGrams(it.grams)));
-    if (it.review_count) { sub.appendChild(document.createElement("br")); sub.appendChild(document.createTextNode("レビュー " + Number(it.review_count).toLocaleString("ja-JP") + "件")); }
-    figs.appendChild(sub);
-    body.appendChild(figs);
-    var a = h("a", "go", "Yahoo!ショッピングで見る");
-    if (it.url && it.url !== "#") { a.href = it.url; a.target = "_blank"; a.rel = "noopener sponsored"; } else { a.setAttribute("aria-disabled", "true"); }
-    body.appendChild(a);
-    li.appendChild(body);
-    list.appendChild(li);
-  });
+  $("count").textContent = list.length + "件" + (state.sort === "protein" ? "（含有率を確認できた商品のみ）" : "");
+  var ul2 = $("list"); ul2.innerHTML = "";
+  if (!list.length) { ul2.appendChild(h("li", "empty", "この条件に合う商品はありません。種類や並び順を変えてみてください。")); return; }
+  list.forEach(function (it) { ul2.appendChild(card(it, null, false)); });
 }
 
 fetch("data/items.json?t=" + Date.now())

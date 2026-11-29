@@ -156,7 +156,7 @@ def build_item(hit, group, sid="", pid=""):
         "per_kg_protein": int(round(per_kg / (pct / 100))) if pct else None,
         "group": group,
         "url": affiliate_url(hit.get("url", ""), sid, pid),
-        "image": image.get("medium") or image.get("small") or "",
+        "image": (hit.get("exImage") or {}).get("url") or image.get("medium") or image.get("small") or "",
         "review_avg": review.get("rate"),
         "review_count": review.get("count"),
         "code": hit.get("code") or hit.get("url", ""),
@@ -171,6 +171,7 @@ def fetch(keyword, page, client_id):
         "start": (page - 1) * PER_PAGE + 1,
         "sort": "-review_count",
         "in_stock": "true",
+        "image_size": 300,
     }
     url = ENDPOINT + "?" + urllib.parse.urlencode(params)
     for attempt in range(4):
