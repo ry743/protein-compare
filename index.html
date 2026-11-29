@@ -54,7 +54,11 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(26px, 7.4vw
 .rank { font-family: var(--display); font-size: 22px; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .item:first-child .rank { color: var(--stamp); }
 .name { font-weight: 700; font-size: 15px; line-height: 1.45; margin: 0 0 2px; overflow-wrap: anywhere; }
-.shop { font-size: 12.5px; color: var(--muted); margin: 0 0 8px; }
+.shop { font-size: 12.5px; color: var(--muted); margin: 0; }
+.top { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 8px; }
+.thumb { flex: none; width: 72px; height: 72px; object-fit: contain; background: #fff; border: 1px solid var(--soft); }
+.info { min-width: 0; }
+.pro { margin: 0 0 8px; font-size: 12.5px; color: var(--muted); }
 .figs { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .per { font-size: 12px; color: var(--muted); }
 .per b { display: block; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.1; color: var(--ink); font-variant-numeric: tabular-nums; }
@@ -86,7 +90,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--stamp); outline
 
   <ul class="notes">
     <li>1kgあたりの値段は、商品名に書かれた容量から計算しています。複数個セットや、容量が読み取れない商品は表示していません。</li>
-    <li>タンパク質の含有率は反映していません。同じ重さでも、含有量は商品で違います。購入前に商品ページの成分表示を確認してください。</li>
+    <li>タンパク質の含有率は、商品説明の文章から機械的に読み取っています。読み取れない商品は「読み取れませんでした」と表示し、読み取りを誤ることもあります。同じ重さでも含有量は商品で違うので、購入前に商品ページの成分表示を確認してください。</li>
+    <li>商品画像と商品情報は、Yahoo!ショッピングから取得しています。</li>
     <li>価格は取得した時点のものです。送料やポイントは含みません。最新の価格と在庫は、Yahoo!ショッピングの商品ページで確認してください。</li>
     <li>このページは広告（アフィリエイトリンク）を含みます。リンク経由で購入されると、運営者に報酬が入ります。</li>
   </ul>
@@ -99,7 +104,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--stamp); outline
 
 <script>
 var GROUPS = ["すべて", "ホエイ", "ソイ", "WPI", "その他"];
-var SORTS = [{ id: "per_kg", label: "1kg単価が安い順" }, { id: "review", label: "レビュー数が多い順" }];
+var SORTS = [{ id: "per_kg", label: "1kg単価が安い順" }, { id: "protein", label: "タンパク質あたりが安い順" }, { id: "review", label: "レビュー数が多い順" }];
 var state = { group: "すべて", sort: "per_kg" };
 var DATA = { items: [], updated: "", sample: false };
 
@@ -125,9 +130,13 @@ function render() {
   $("sampleBox").innerHTML = "";
   if (DATA.sample) $("sampleBox").appendChild(h("div", "sample", "サンプル表示です。自動取得が始まると、実際の商品に置き換わります。"));
 
-  var items = DATA.items.filter(function (it) { return state.group === "すべて" || it.group === state.group; });
+  var items = DATA.items.filter(function (it) {
+    return (state.group === "すべて" || it.group === state.group) && (state.sort !== "protein" || it.per_kg_protein);
+  });
   items.sort(function (a, b) {
-    return state.sort === "review" ? (b.review_count || 0) - (a.review_count || 0) : a.per_kg - b.per_kg;
+    if (state.sort === "review") return (b.review_count || 0) - (a.review_count || 0);
+    if (state.sort === "protein") return a.per_kg_protein - b.per_kg_protein;
+    return a.per_kg - b.per_kg;
   });
   $("count").textContent = items.length + "件";
   $("updated").textContent = "更新：" + (DATA.updated || "−");
@@ -138,12 +147,24 @@ function render() {
     var li = h("li", "item");
     li.appendChild(h("div", "rank", String(i + 1)));
     var body = h("div");
+    var top = h("div", "top");
+    if (it.image) {
+      var im = h("img", "thumb"); im.src = it.image; im.alt = ""; im.width = 72; im.height = 72; im.loading = "lazy";
+      im.addEventListener("error", function () { this.style.display = "none"; });
+      top.appendChild(im);
+    }
+    var info = h("div", "info");
     var nm = h("p", "name", it.name);
-    if (i === 0 && state.sort === "per_kg") nm.appendChild(h("span", "stamp", "最安"));
-    body.appendChild(nm);
-    body.appendChild(h("p", "shop", it.shop));
+    if (i === 0 && state.sort !== "review") nm.appendChild(h("span", "stamp", "最安"));
+    info.appendChild(nm);
+    info.appendChild(h("p", "shop", it.shop));
+    top.appendChild(info);
+    body.appendChild(top);
+    body.appendChild(h("p", "pro", it.protein_pct ? "タンパク質含有率 約" + it.protein_pct + "%（商品説明より）" : "タンパク質含有率：読み取れませんでした"));
     var figs = h("div", "figs");
-    var per = h("div", "per", "1kgあたり"); per.appendChild(h("b", null, yen(it.per_kg)));
+    var useProtein = state.sort === "protein" && it.per_kg_protein;
+    var per = h("div", "per", useProtein ? "タンパク質1kgあたり" : "1kgあたり");
+    per.appendChild(h("b", null, yen(useProtein ? it.per_kg_protein : it.per_kg)));
     figs.appendChild(per);
     var sub = h("div", "sub");
     sub.appendChild(document.createTextNode(yen(it.price) + "／" + fmtGrams(it.grams)));
