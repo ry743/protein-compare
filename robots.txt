@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ry743.github.io/protein-compare/sitemap.xml
