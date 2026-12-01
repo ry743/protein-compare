@@ -136,7 +136,6 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
     <summary>このページの見方と注意</summary>
     <ul>
       <li>掲載しているのは、Yahoo!ショッピングで取得した人気の商品です。市場にあるすべての商品ではありません。</li>
-      <li>ダンベルの「1kgあたり」は、商品名に「合計○kg」と書かれている商品、または重量が1つだけ書かれている商品を対象に、価格を総重量で割って計算しています。セットやペアで合計が書かれていない商品は、計算していません。</li>
       <li>価格は取得した時点のものです。送料やポイントは含みません。最新の価格と在庫は、各商品ページで確認してください。</li>
       <li>安全のため、使い方や重さの目安は、商品の説明書に従ってください。体調に不安のある方は、運動を始める前に、医師に相談してください。</li>
       <li>リンク経由で購入されると、運営者に報酬が入ることがあります。掲載の順番は、価格やレビューなどの数字で決めていて、報酬の額は関係していません。</li>
@@ -151,8 +150,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
 </div>
 <script>
 var CATS = ["すべて", "ダンベル", "トレーニングマット", "プッシュアップバー", "リストストラップ", "トレーニングベルト", "シェイカー"];
-var SORTS = [{ id: "review", label: "レビューが多い順" }, { id: "rate", label: "評価が高い順" }, { id: "cheap", label: "価格が安い順" }, { id: "perkg", label: "1kgあたりが安い順" }];
-var SORT_TITLE = { review: "レビューが多い順", rate: "評価が高い順", cheap: "価格が安い順", perkg: "1kgあたりが安い順" };
+var SORTS = [{ id: "review", label: "レビューが多い順" }, { id: "cheap", label: "価格が安い順" }, { id: "rate", label: "評価が高い順" }];
+var SORT_TITLE = { review: "レビューが多い順", rate: "評価が高い順", cheap: "価格が安い順" };
 var state = { q: "", cat: "すべて", sort: "review" };
 var DATA = { items: [] };
 
@@ -175,7 +174,7 @@ function chips(root, opts, key, labelOf) {
     var id = typeof o === "object" ? o.id : o;
     var b = h("button", null, labelOf(o)); b.type = "button";
     b.setAttribute("aria-pressed", String(state[key] === id));
-    b.addEventListener("click", function () { state[key] = id; if (key === "cat" && id !== "ダンベル" && state.sort === "perkg") state.sort = "review"; render(); });
+    b.addEventListener("click", function () { state[key] = id; render(); });
     root.appendChild(b);
   });
 }
@@ -207,7 +206,6 @@ function card(it) {
   var b = h("b"); b.appendChild(h("i", null, "¥")); b.appendChild(document.createTextNode(yen(it.price)));
   big.appendChild(b); deal.appendChild(big);
   var sub = h("div", "sub");
-  if (it.kg) { sub.appendChild(h("strong", null, it.kg + "kg")); sub.appendChild(h("span", "spec", "1kgあたり ¥" + yen(it.per_kg))); }
   deal.appendChild(sub);
   var a0 = h("a", "go", "見る"); setLink(a0, it); deal.appendChild(a0);
   li.appendChild(deal);
@@ -216,24 +214,21 @@ function card(it) {
 function render() {
   var cats = CATS;
   chips($("fCat"), cats, "cat", function (o) { return o; });
-  var sorts = SORTS.filter(function (s) { return s.id !== "perkg" || state.cat === "ダンベル"; });
-  chips($("fSort"), sorts, "sort", function (o) { return o.label; });
+  chips($("fSort"), SORTS, "sort", function (o) { return o.label; });
   var q = norm(state.q).split(" ").filter(Boolean);
   var items = DATA.items.filter(function (it) {
     if (state.cat !== "すべて" && it.category !== state.cat) return false;
-    if (state.sort === "perkg" && !it.per_kg) return false;
     var n = norm(it.name + " " + it.shop);
     return q.every(function (w) { return n.indexOf(w) >= 0; });
   });
   items.sort(function (a, b) {
     if (state.sort === "cheap") return a.price - b.price;
-    if (state.sort === "perkg") return a.per_kg - b.per_kg;
     if (state.sort === "rate") return ((b.review_count >= 10 ? b.review_avg : 0) || 0) - ((a.review_count >= 10 ? a.review_avg : 0) || 0) || (b.review_count || 0) - (a.review_count || 0);
     return (b.review_count || 0) - (a.review_count || 0);
   });
   $("ttl").textContent = (state.cat === "すべて" ? "すべての商品" : state.cat) + "（" + SORT_TITLE[state.sort] + "）";
   $("count").textContent = items.length + "件";
-  $("note").textContent = state.sort === "rate" ? "評価の高い順は、レビューが10件以上ある商品だけを対象に並べています。" : state.sort === "perkg" ? "商品名の重量から計算できた商品だけを表示しています。" : "";
+  $("note").textContent = state.sort === "rate" ? "評価の高い順は、レビューが10件以上ある商品だけを対象に並べています。" : "";
   var ul = $("list"); ul.innerHTML = "";
   if (!items.length) { ul.appendChild(h("li", "empty", DATA.items.length ? "この条件に合う商品はありません。種類や言葉を変えてみてください。" : "商品データを準備中です。しばらくしてからもう一度開いてください。")); return; }
   items.forEach(function (it) { ul.appendChild(card(it)); });
