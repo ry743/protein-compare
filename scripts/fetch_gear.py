@@ -30,13 +30,20 @@ CATEGORIES = [
     ("トレーニングベルト", ["トレーニングベルト 筋トレ"], ["ベルト"], ["腹巻", "ダイエットベルト", "骨盤", "コルセット", "ズボン", "ファッション"]),
     ("シェイカー", ["プロテインシェイカー"], ["シェイカー"], ["カクテル", "バー用品"]),
 ]
+TOTAL_RE = re.compile(r"合計\s*(\d+(?:\.\d+)?)\s*(?:kg|キロ)", re.IGNORECASE)
 KG_RE = re.compile(r"(\d+(?:\.\d+)?)\s*(?:kg|キロ)", re.IGNORECASE)
 PAIR_RE = re.compile(r"ペア|両手|左右|2個|2本|二個|一組|1組|セット")
 
 
 def parse_kg(name):
-    """ダンベル用: 商品名の重量。セットやペアなど、数え方があいまいな商品は None（1kg単価を出さない）。"""
-    n = re.sub(r"(?<!\d)1\s*(?:個|本)", " ", norm(name))
+    """ダンベル用: 商品の総重量。「合計Nkg」と書かれていればその値、重量が1つだけでセットでもなければその値。
+    セットやペアで合計が書かれていない商品は None（1kg単価を出さない）。"""
+    n0 = norm(name)
+    tm = TOTAL_RE.findall(n0)
+    if len(set(tm)) == 1:   # 「2個セット 合計20kg」のように、合計の重量が書かれている
+        kg = float(tm[0])
+        return kg if 0.5 <= kg <= 200 else None
+    n = re.sub(r"(?<!\d)1\s*(?:個|本)", " ", n0)
     if MULTI_RE.search(n) or PAIR_RE.search(n):
         return None
     ms = KG_RE.findall(n)
