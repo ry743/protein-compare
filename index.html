@@ -98,8 +98,8 @@ h2 small { margin-left: auto; white-space: nowrap; font-size: 13px; font-weight:
 .empty { background: var(--card); border-radius: 14px; padding: 18px; color: var(--muted); }
 
 .credit a, details.first a { color: var(--cta); }
-.gearlink { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: fit-content; margin: 0 0 12px auto; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-weight: 500; font-size: 13px; text-decoration: none; }
-.gearlink b { font-size: 15px; line-height: 1; }
+.gearlink { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 24px 0 0; padding: 13px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink); font-weight: 700; font-size: 14.5px; text-decoration: none; }
+.gearlink b { font-size: 18px; line-height: 1; color: var(--cta); }
 details.first { margin: 0 0 14px; font-size: 14.5px; }
 details.first summary { font-size: 15px; }
 details.first ul { margin: 10px 0 0; padding-left: 1.2em; }
@@ -121,19 +121,19 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px soli
   <p class="ad">このページは広告（アフィリエイトリンク）を含みます。</p>
 
   <details class="first">
-    <summary>プロテイン・筋トレがはじめての方へ</summary>
-    <ul><li><a href="guide-types.html">ホエイ・ソイ・WPIの違い</a></li><li><a href="guide-choose.html">プロテインの選び方：価格・含有率・レビューの見方</a></li><li><a href="train-start.html">自宅筋トレの始め方</a></li><li><a href="train-gear.html">筋トレ初心者が最初にそろえたい道具</a></li></ul>
+    <summary>プロテイン・トレーニングがはじめての方へ</summary>
+    <ul><li><a href="guide-types.html">ホエイ・ソイ・WPIの違い</a></li><li><a href="guide-choose.html">プロテインの選び方：価格・含有率・レビューの見方</a></li><li><a href="train-start.html">自宅筋トレの始め方</a></li><li><a href="train-gear.html">筋トレ初心者が最初にそろえたい道具</a></li><li><a href="gear.html">トレーニング用品を見る</a></li></ul>
   </details>
 
-  <a class="gearlink" href="gear.html"><span>トレーニング用品を見る</span><b>›</b></a>
-
-  <div class="panel">
+    <div class="panel">
     <div class="searchrow"><input id="q" type="search" placeholder="商品名で検索（例：ザバス、ソイ、チョコ）" autocomplete="off" enterkeyhint="search" aria-label="商品名で検索"></div>
     <div class="row"><span class="lab">種類</span><div class="chips" id="fGroup"></div></div>
   </div>
 
   <h2><span>すべての商品<br>（1食30gあたりの安い順）</span><small id="count"></small></h2>
   <ul class="list" id="list"></ul>
+
+  <a class="gearlink" href="gear.html"><span>プロテインと一緒に、トレーニング用品も見る</span><b>›</b></a>
 
   <details>
     <summary>このページの見方と注意</summary>
