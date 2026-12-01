@@ -10,3 +10,4 @@ table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}th,td{bor
 .note{font-size:13px;color:#9ba1a8}
 .cta{display:flex;align-items:center;justify-content:center;min-height:50px;margin:28px 0;border-radius:10px;background:#d4ff2e;color:#0b0c0e;font-weight:900;text-decoration:none}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid #2a2d33;font-size:13px}footer a{margin-right:14px}
+.buy{display:flex;flex-direction:column;gap:8px;margin:12px 0}.buy a{display:flex;align-items:center;justify-content:center;min-height:46px;border:2px solid #d4ff2e;border-radius:10px;color:#d4ff2e;font-weight:700;text-decoration:none;text-align:center;padding:0 12px}
