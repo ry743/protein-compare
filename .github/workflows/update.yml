@@ -20,8 +20,9 @@ jobs:
         run: python scripts/fetch_items.py
         env:
           YAHOO_CLIENT_ID: ${{ secrets.YAHOO_CLIENT_ID }}
-          VC_SID: ${{ secrets.VC_SID }}
-          VC_PID: ${{ secrets.VC_PID }}
+          # sid/pid は公開リンクに載る番号なので、Secretsではなく直接書く
+          VC_SID: "3790498"
+          VC_PID: "892763473"
       - name: 変更があれば保存
         run: |
           git config user.name "github-actions[bot]"
