@@ -16,3 +16,6 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid #2a2d33;font-size:1
 .shop:active{transform:translateY(2px);box-shadow:0 1px 0 #b34d00}
 .shop .m{font-size:17px;font-weight:900;line-height:1.3}
 .shop .s{font-size:12.5px;font-weight:700;opacity:.85}
+
+.shop.xb{background:#1a73ff;color:#fff;box-shadow:0 3px 0 #0b3f99}
+.shop.xb:active{box-shadow:0 1px 0 #0b3f99}
