@@ -53,11 +53,22 @@ def buy_block(a):
             f'<a class="shop" href="{yahoo(kw)}" target="_blank" rel="noopener sponsored"><span class="m">人気の{label}を見る</span><span class="s">Yahoo!ショッピングで価格・レビューをチェック</span></a>'
             f'<a class="shop xb" href="{xebio(kw)}" target="_blank" rel="noopener sponsored"><span class="m">スーパースポーツゼビオで見る</span></a></div>\n')
 
+def live_block(a):
+    out = ""
+    for w in a.get("live", []):
+        attrs = " ".join(f'data-{k}="{v}"' for k, v in w.items() if k != "title")
+        out += f'<h2>{w["title"]}</h2>\n<div class="live" {attrs}>読み込み中…</div>\n'
+    out += '<p class="note">価格・在庫・送料は変わります。購入前に、ショップのページで確認してください。このサイトに載せている商品は、Yahoo!ショッピングの掲載情報を、毎日更新したものです。</p>\n'
+    return out
+
+CREDIT = '<span style="margin:15px 15px 15px 15px"><a href="https://developer.yahoo.co.jp/sitemap/">Webサービス by Yahoo! JAPAN</a></span>\n'
+
 def page(a):
     t = {x["slug"]: x for x in ARTS}
     body = f'<h1>{a["title"]}</h1>\n<p class="note">このページは広告（アフィリエイトリンク）を含みます。</p>\n<p>{a["lead"]}</p>\n'
     for h2, html in a["secs"]:
         body += f"<h2>{h2}</h2>\n{html}\n"
+    if a.get("live"): body += live_block(a)
     if a.get("buy"): body += buy_block(a)
     rel = "".join(f'<li><a href="{s}.html">{t[s]["title"]}</a></li>' for s in related(a))
     body += f"<h2>あわせて読みたい</h2>\n<ul>{rel}</ul>\n"
@@ -67,7 +78,9 @@ def page(a):
     if a["cat"] == "p": body += '<a class="cta" href="./">1食あたりの安い順でプロテインを見る</a>\n\n'
     elif a["cat"] == "g": body += '<a class="cta" href="gear.html">トレーニング用品を比較して見る</a>\n\n'
     else: body += '<a class="cta" href="train-gear.html">最初にそろえたい道具を見る</a>\n\n'
-    return head(a["title"], a["desc"], a["slug"]) + body + FOOT + FOOT_TAIL
+    tail = FOOT_TAIL
+    if a.get("live"): tail = CREDIT + '<script src="live.js?v=2"></script>\n' + tail
+    return head(a["title"], a["desc"], a["slug"]) + body + FOOT + tail
 
 for a in ARTS: wr(a["slug"] + ".html", page(a))
 
