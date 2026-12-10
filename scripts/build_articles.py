@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://ry743.github.io/protein-compare/"
 SID, PID_Y, PID_X = "3790498", "892763473", "892763644"
-DATE = "2026-12-07"
+DATE = "2026-12-10"
 
 def rd(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 def wr(p, s): open(os.path.join(ROOT, p), "w", encoding="utf-8").write(s)
@@ -69,6 +69,7 @@ def page(a):
     for h2, html in a["secs"]:
         body += f"<h2>{h2}</h2>\n{html}\n"
     if a.get("live"): body += live_block(a)
+    for h2, html in a.get("tailsecs", []): body += f"<h2>{h2}</h2>\n{html}\n"
     if a.get("buy"): body += buy_block(a)
     rel = "".join(f'<li><a href="{s}.html">{t[s]["title"]}</a></li>' for s in related(a))
     body += f"<h2>あわせて読みたい</h2>\n<ul>{rel}</ul>\n"
@@ -86,16 +87,16 @@ for a in ARTS: wr(a["slug"] + ".html", page(a))
 
 # 記事一覧
 idx = "<h1>記事一覧</h1>\n<p>プロテインとトレーニングについての記事です。気になるテーマから読んでください。</p>\n"
-fixed = {"p": [("whey-what", "乳清タンパク（ホエイ）とは？"), ("whey-vs-soy", "ホエイとソイはどっちがいい？目的別の選び方"), ("protein-timing", "プロテインはいつ飲む？タイミングの考え方"), ("protein-amount", "プロテインは1日何杯？量の目安と考え方"), ("guide-types", "ホエイ・ソイ・WPIプロテインの違い"), ("guide-choose", "プロテインの選び方")],
+fixed = {"p": [("whey-what", "乳清タンパク（ホエイ）とは？"), ("whey-vs-soy", "ホエイとソイはどっちがいい？目的別の選び方"), ("wpi-vs-wpc", "WPIとWPCの違い"), ("protein-timing", "プロテインはいつ飲む？タイミングの考え方"), ("protein-amount", "プロテインは1日何杯？量の目安と考え方"), ("guide-types", "ホエイ・ソイ・WPIプロテインの違い"), ("guide-choose", "プロテインの選び方")],
          "t": [("train-start", "自宅筋トレの始め方")], "g": [("train-gear", "筋トレ初心者が最初にそろえたい道具")]}
 for c, name in CATS.items():
-    idx += f"<h2>{name}</h2>\n<ul>" + "".join(f'<li><a href="{s}.html">{t}</a></li>' for s, t in fixed[c]) + "".join(f'<li><a href="{a["slug"]}.html">{a["title"]}</a></li>' for a in ARTS if a["cat"] == c) + "</ul>\n"
+    idx += f"<h2>{name}</h2>\n<ul>" + "".join(f'<li><a href="{s}.html">{t}</a></li>' for s, t in fixed[c]) + "".join(f'<li><a href="{a["slug"]}.html">{a["title"]}</a></li>' for a in ARTS if a["cat"] == c and not a.get("fixed") and a["slug"] not in ("wpi-vs-wpc",)) + "</ul>\n"
 idx += '<a class="cta" href="./">1食あたりの安い順でプロテインを見る</a>\n\n'
 wr("articles.html", head("記事一覧", "プロテインの選び方・飲み方、自宅トレーニングの始め方、トレーニング用品の選び方の記事一覧です。", "articles") + idx + FOOT + FOOT_TAIL)
 
 # サイトマップ
 base_pages = ["", "gear.html", "gear-dumbbell.html", "gear-mat.html", "guide-types.html", "guide-choose.html", "train-start.html", "train-gear.html", "whey-what.html", "whey-vs-soy.html", "protein-timing.html", "protein-amount.html", "articles.html", "about.html"]
-urls = base_pages + [a["slug"] + ".html" for a in ARTS]
+urls = base_pages + [a["slug"] + ".html" for a in ARTS if a["slug"] + ".html" not in base_pages]
 wr("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{DATE}</lastmod></url>\n" for p in urls) + "</urlset>\n")
 
 # 既存ページに「記事一覧」リンクを追加（初回のみ）
