@@ -35,19 +35,30 @@
     var ol = h("ol", "lv-list");
     list.forEach(function (it) {
       var li = h("li", "lv-item");
+      if (it.image) {
+        var ia = h("a", "lv-img");
+        if (it.url) { ia.href = it.url; ia.target = "_blank"; ia.rel = "noopener sponsored"; }
+        ia.setAttribute("tabindex", "-1"); ia.setAttribute("aria-hidden", "true");
+        var im = document.createElement("img");
+        im.src = it.image; im.alt = ""; im.loading = "lazy"; im.width = 72; im.height = 72; im.referrerPolicy = "no-referrer";
+        im.onerror = function () { ia.style.display = "none"; li.classList.add("noimg"); };
+        ia.appendChild(im); li.appendChild(ia);
+      }
+      var body = h("div", "lv-body");
       var a = h("a", "lv-name", cut(clean(it.name), 44));
       if (it.url) { a.href = it.url; a.target = "_blank"; a.rel = "noopener sponsored"; }
-      li.appendChild(a);
+      body.appendChild(a);
       var meta = [];
       if (it.shop) meta.push(it.shop);
       if (it.review_count) meta.push("★" + (it.review_avg || "-") + "（" + yen(it.review_count) + "件）");
-      li.appendChild(h("div", "lv-meta", meta.join("　")));
+      body.appendChild(h("div", "lv-meta", meta.join("　")));
       var p = h("div", "lv-price");
       if (d.src === "items" && per30(it) != null) {
         var b = h("b", null, "¥" + (per30(it) >= 100 ? yen(Math.round(per30(it))) : per30(it).toFixed(1)));
         p.appendChild(b); p.appendChild(h("span", null, " / 1食30g　総額 ¥" + yen(it.price)));
       } else { p.appendChild(h("b", null, "¥" + yen(it.price))); }
-      li.appendChild(p);
+      body.appendChild(p);
+      li.appendChild(body);
       ol.appendChild(li);
     });
     box.appendChild(ol);

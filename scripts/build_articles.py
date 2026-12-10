@@ -80,7 +80,7 @@ def page(a):
     elif a["cat"] == "g": body += '<a class="cta" href="gear.html">トレーニング用品を比較して見る</a>\n\n'
     else: body += '<a class="cta" href="train-gear.html">最初にそろえたい道具を見る</a>\n\n'
     tail = FOOT_TAIL
-    if a.get("live"): tail = CREDIT + '<script src="live.js?v=2"></script>\n' + tail
+    if a.get("live"): tail = CREDIT + '<script src="live.js?v=3"></script>\n' + tail
     return head(a["title"], a["desc"], a["slug"]) + body + FOOT + tail
 
 for a in ARTS: wr(a["slug"] + ".html", page(a))
