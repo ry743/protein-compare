@@ -12,7 +12,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"プロテインリサーチ","url":"https://ry743.github.io/protein-compare/","inLanguage":"ja"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap"></noscript>
 <style>
 /* Layout idea: a gym scoreboard. Price per serving is the big condensed number; three "picks" up top, a compact list below. */
 :root {
@@ -48,7 +49,10 @@ h1 em { font-style: normal; color: var(--cta); }
 .card { position: relative; }
 .title a { color: inherit; text-decoration: none; }
 .title a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
-.card:has(.title a[href]):hover { background: var(--soft); }
+.card.linked:hover { background: var(--soft); }
+.more { list-style: none; text-align: center; padding: 6px 0 2px; }
+.more button { font: inherit; font-weight: 700; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 12px; min-height: 48px; padding: 0 22px; width: 100%; cursor: pointer; }
+.more button:hover { background: var(--soft); }
 .go { position: relative; z-index: 1; }
 .row { display: flex; align-items: center; gap: 12px; padding: 9px 0; }
 .row + .row { border-top: 1px solid var(--line); }
@@ -160,6 +164,7 @@ var SERVINGS = [20, 30, 40];
 var SORTS = [{ id: "pct", label: "タンパク質含有率が高い順" }, { id: "review", label: "レビューが多い順" }, { id: "cheap", label: "1食が安い順" }, { id: "protein", label: "タンパク質あたりが安い順" }];
 var state = { q: "", group: "すべて", serving: 30, sort: "cheap" };
 var DATA = { items: [], updated: "", sample: false };
+var PAGE = 24, shown = PAGE, shownKey = "";
 
 function $(id) { return document.getElementById(id); }
 function h(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -201,7 +206,7 @@ function stars(it) {
 }
 
 function card(it, labels, big) {
-  var li = h("li", "card");
+  var li = h("li", "card" + (it.url && it.url !== "#" ? " linked" : ""));
   if (labels && labels.length) {
     var tags = h("div", "tags");
     labels.forEach(function (t) { tags.appendChild(h("span", "tag", t)); });
@@ -294,7 +299,17 @@ function render() {
   $("count").textContent = list.length + "件";
   var ul2 = $("list"); ul2.innerHTML = "";
   if (!list.length) { ul2.appendChild(h("li", "empty", state.q ? "「" + state.q + "」に合う商品はありません。別の言葉で探してみてください。" : "この条件に合う商品はありません。種類を変えてみてください。")); return; }
-  list.forEach(function (it) { ul2.appendChild(card(it, null, false)); });
+  var key = state.q + "|" + state.group + "|" + state.sort;
+  if (key !== shownKey) { shown = PAGE; shownKey = key; }
+  var frag = document.createDocumentFragment();
+  list.slice(0, shown).forEach(function (it) { frag.appendChild(card(it, null, false)); });
+  ul2.appendChild(frag);
+  if (list.length > shown) {
+    var more = h("li", "more");
+    var mb = h("button", null, "さらに表示する（残り" + (list.length - shown) + "件）"); mb.type = "button";
+    mb.addEventListener("click", function () { shown += PAGE; render(); });
+    more.appendChild(mb); ul2.appendChild(more);
+  }
 }
 
 fetch("data/items.json?t=" + Date.now())
