@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 07:02",
+ "updated": "2026-12-12 06:52",
  "sample": false,
  "items": [
   {
@@ -59,7 +59,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-771",
    "review_avg": 4.53,
-   "review_count": 614,
+   "review_count": 615,
    "code": "grong_grong-771"
   },
   {
@@ -149,23 +149,8 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-715",
    "review_avg": 4.4,
-   "review_count": 782,
+   "review_count": 785,
    "code": "grong_grong-715"
-  },
-  {
-   "name": "ソイプロテイン 1kg チョコ バナナ レビューで500円OFF ダイエット 置き換え 健康 美容 乳酸菌100億 ビタミン11種 美味しい 飲みやすい 爆買",
-   "shop": "SOLIA SHOP Yahoo!店",
-   "price": 3150,
-   "grams": 1000,
-   "per_kg": 3150,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ソイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbabycresco%2Fambique-17.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/babycresco_ambique-17",
-   "review_avg": 4.54,
-   "review_count": 729,
-   "code": "babycresco_ambique-17"
   },
   {
    "name": "ソイプロテイン 1kg ザプロ 選べる8フレーバー ダイエット 低脂質 低糖質 低カロリー 植物性 プロテイン リッチチョコ 黒ごまきなこ ほうじ茶 爆買 超PayPay祭",
@@ -194,7 +179,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-596.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-596",
    "review_avg": 4.45,
-   "review_count": 1110,
+   "review_count": 1111,
    "code": "grong_grong-596"
   },
   {
@@ -211,6 +196,21 @@
    "review_avg": 4.47,
    "review_count": 242,
    "code": "perform-milim_jakssoyprotein"
+  },
+  {
+   "name": "ソイプロテイン 1kg チョコ バナナ レビューで500円OFF ダイエット 置き換え 健康 美容 乳酸菌100億 ビタミン11種 美味しい 飲みやすい 爆買",
+   "shop": "SOLIA SHOP Yahoo!店",
+   "price": 3679,
+   "grams": 1000,
+   "per_kg": 3679,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ソイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbabycresco%2Fambique-17.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/babycresco_ambique-17",
+   "review_avg": 4.54,
+   "review_count": 731,
+   "code": "babycresco_ambique-17"
   },
   {
    "name": "◆森永 おいしい大豆プロテイン コーヒー味 900g",
@@ -258,7 +258,7 @@
    "code": "sundrugec_4902777308395"
   },
   {
-   "name": "【期間限定 ポイント5倍 15日23:59まで】プロテイン ソイ ウィンゾーン 1kg 選べる風味 WINZONE 置き換え ダイエット プロテイン 女性 男性 大豆 栄養補給",
+   "name": "プロテイン ソイ ウィンゾーン 1kg 選べる風味 WINZONE 置き換え ダイエット プロテイン 女性 男性 大豆 栄養補給 美味しい シェイク 美容 鉄 乳酸菌",
    "shop": "日本新薬ヘルスケアYahoo!ショッピング店",
    "price": 3980,
    "grams": 1000,
@@ -284,7 +284,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falpron%2Flightsoy001.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/alpron_lightsoy001",
    "review_avg": 4.32,
-   "review_count": 2109,
+   "review_count": 2110,
    "code": "alpron_lightsoy001"
   },
   {
@@ -434,7 +434,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-cam.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-cam",
    "review_avg": 4.62,
-   "review_count": 348,
+   "review_count": 349,
    "code": "x-plosion_wpcfl-cam"
   },
   {
@@ -824,7 +824,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fperform-milim%2Fjakswhey.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/perform-milim_jakswhey",
    "review_avg": 4.58,
-   "review_count": 521,
+   "review_count": 522,
    "code": "perform-milim_jakswhey"
   },
   {
@@ -1304,7 +1304,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fultora-official%2Frnwdp01.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/ultora-official_rnwdp01",
    "review_avg": 4.59,
-   "review_count": 180,
+   "review_count": 181,
    "code": "ultora-official_rnwdp01"
   },
   {
@@ -1423,8 +1423,8 @@
    "group": "WPI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhogarakagenki%2Fsat-04.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/hogarakagenki_sat-04",
-   "review_avg": 4.44,
-   "review_count": 48,
+   "review_avg": 4.43,
+   "review_count": 49,
    "code": "hogarakagenki_sat-04"
   },
   {
@@ -1638,21 +1638,6 @@
    "code": "choice-protein_129544223"
   },
   {
-   "name": "WPI アイソレート グラスフェッド ホエイプロテイン ココア 1kg 無添加 Choice(チョイス) 人工甘味料不使用 ホエイ プロテイン ダイエット",
-   "shop": "Choice公式 Yahoo!ショッピング店",
-   "price": 10289,
-   "grams": 1000,
-   "per_kg": 10289,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "WPI",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchoice-protein%2F147135141.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/choice-protein_147135141",
-   "review_avg": 4.45,
-   "review_count": 20,
-   "code": "choice-protein_147135141"
-  },
-  {
    "name": "グリコホエイプロテイン　高たんぱく低糖質プレーン680g 【送料込み】",
    "shop": "パワースティションヤフー店",
    "price": 7490,
@@ -1739,7 +1724,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshizennoyakata%2Fprotein.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/shizennoyakata_protein",
    "review_avg": 4.5,
-   "review_count": 1352,
+   "review_count": 1353,
    "code": "shizennoyakata_protein"
   },
   {
