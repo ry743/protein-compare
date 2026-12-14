@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14 06:50",
+ "updated": "2026-12-15 06:48",
  "sample": false,
  "items": [
   {
-   "name": "12/15〜ポイント10%＋限定クーポン｜グロング ソイプロテイン 3kg プレーン プロテイン ソイ 大豆プロテイン 甘味料無添加 シンプルソイプロテイン 爆買",
+   "name": "12/15までポイント10%＋限定クーポン｜グロング ソイプロテイン 3kg プレーン プロテイン ソイ 大豆プロテイン 甘味料無添加 シンプルソイプロテイン 爆買",
    "shop": "GronG Yahoo!店",
    "price": 4980,
    "grams": 3000,
@@ -58,8 +58,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-771",
-   "review_avg": 4.53,
-   "review_count": 620,
+   "review_avg": 4.52,
+   "review_count": 624,
    "code": "grong_grong-771"
   },
   {
@@ -104,7 +104,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fasbodywing0103.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/bodywings_asbodywing0103",
    "review_avg": 4.57,
-   "review_count": 1107,
+   "review_count": 1108,
    "code": "bodywings_asbodywing0103"
   },
   {
@@ -133,12 +133,12 @@
    "group": "その他",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fmxpfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_mxpfl-ch",
-   "review_avg": 4.62,
-   "review_count": 106,
+   "review_avg": 4.63,
+   "review_count": 108,
    "code": "x-plosion_mxpfl-ch"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜グロング ソイプロテイン 1kg 黒糖きなこ チョコレート バナナ 大豆プロテイン シンプルソイプロテイン 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ソイプロテイン 1kg 黒糖きなこ チョコレート バナナ 大豆プロテイン シンプルソイプロテイン 爆買",
    "shop": "GronG Yahoo!店",
    "price": 2480,
    "grams": 1000,
@@ -149,7 +149,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-715",
    "review_avg": 4.4,
-   "review_count": 789,
+   "review_count": 793,
    "code": "grong_grong-715"
   },
   {
@@ -164,11 +164,11 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-prs.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-prs",
    "review_avg": 4.36,
-   "review_count": 438,
+   "review_count": 439,
    "code": "virginbeautyshop_ta-the-prs"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜ソイプロテイン 大豆プロテイン 植物由来甘味料 ステビア使用 ビタミン11種 ミネラル3種 1kg GronG 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜ソイプロテイン 大豆プロテイン 植物由来甘味料 ステビア使用 ビタミン11種 ミネラル3種 1kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 3480,
    "grams": 1000,
@@ -209,7 +209,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbabycresco%2Fambique-17.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/babycresco_ambique-17",
    "review_avg": 4.54,
-   "review_count": 732,
+   "review_count": 736,
    "code": "babycresco_ambique-17"
   },
   {
@@ -301,6 +301,21 @@
    "review_avg": 4.57,
    "review_count": 233,
    "code": "osharecafe_6025017"
+  },
+  {
+   "name": "ホエイプロテイン3kg 無添加 ナチュラル ボディウイング",
+   "shop": "公式ボディウイング プロテインストア",
+   "price": 13280,
+   "grams": 3000,
+   "per_kg": 4427,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fbodywing-wn3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/bodywings_bodywing-wn3",
+   "review_avg": 4.66,
+   "review_count": 907,
+   "code": "bodywings_bodywing-wn3"
   },
   {
    "name": "◆ザバス ソイプロテイン ココア味 900g",
@@ -453,21 +468,6 @@
    "code": "x-plosion_wpcfl-st"
   },
   {
-   "name": "エクスプロージョン WPC 3kg 甘さゼロカフェオレ味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-z-co.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-z-co",
-   "review_avg": 4.53,
-   "review_count": 298,
-   "code": "x-plosion_wpcfl-z-co"
-  },
-  {
    "name": "エクスプロージョン WPC 3kg 杏仁豆腐味 100%ホエイプロテイン 大容量",
    "shop": "X-PLOSION Yahoo!店",
    "price": 13790,
@@ -598,8 +598,8 @@
    "group": "ホエイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2F101990727.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_101990727",
-   "review_avg": 4.6,
-   "review_count": 83,
+   "review_avg": 4.61,
+   "review_count": 84,
    "code": "x-plosion_101990727"
   },
   {
@@ -616,21 +616,6 @@
    "review_avg": 4.57,
    "review_count": 83,
    "code": "x-plosion_wpcfl-vnill"
-  },
-  {
-   "name": "エクスプロージョン WPC 3kg アップルミルク味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-apm.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-apm",
-   "review_avg": 4.64,
-   "review_count": 58,
-   "code": "x-plosion_wpcfl-apm"
   },
   {
    "name": "エクスプロージョン WPC 3kg メープル味 100%ホエイプロテイン 大容量",
@@ -693,7 +678,22 @@
    "code": "alpron_wdoun"
   },
   {
-   "name": "12/15〜ポイント5%＋最大600円OFFクーポン｜グロング ジュニアプロテイン 1kg 風味付き GronG 爆買",
+   "name": "ホエイプロテイン1kg 無添加 ナチュラル ボディウイング",
+   "shop": "公式ボディウイング プロテインストア",
+   "price": 4880,
+   "grams": 1000,
+   "per_kg": 4880,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fbodywing-wn1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/bodywings_bodywing-wn1",
+   "review_avg": 4.51,
+   "review_count": 1482,
+   "code": "bodywings_bodywing-wn1"
+  },
+  {
+   "name": "12/15までポイント5%＋最大600円OFFクーポン｜グロング ジュニアプロテイン 1kg 風味付き GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 4980,
    "grams": 1000,
@@ -764,7 +764,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnippon-shinyaku%2F454b.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/nippon-shinyaku_454b",
    "review_avg": 4.73,
-   "review_count": 373,
+   "review_count": 374,
    "code": "nippon-shinyaku_454b"
   },
   {
@@ -809,7 +809,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-pr.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-pr",
    "review_avg": 4.46,
-   "review_count": 3027,
+   "review_count": 3028,
    "code": "virginbeautyshop_ta-the-pr"
   },
   {
@@ -824,7 +824,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fperform-milim%2Fjakswhey.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/perform-milim_jakswhey",
    "review_avg": 4.58,
-   "review_count": 522,
+   "review_count": 523,
    "code": "perform-milim_jakswhey"
   },
   {
@@ -918,7 +918,7 @@
    "code": "grong_grong-399"
   },
   {
-   "name": "12/15〜ポイント15%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 風味付き 3kg 国内製造 タンパク質含有率72%以上 ベーシック GronG 爆買",
+   "name": "12/15までポイント15%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 風味付き 3kg 国内製造 タンパク質含有率72%以上 ベーシック GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 19980,
    "grams": 3000,
@@ -929,11 +929,11 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-522.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-522",
    "review_avg": 4.59,
-   "review_count": 1921,
+   "review_count": 1922,
    "code": "grong_grong-522"
   },
   {
-   "name": "12/15〜ポイント15%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード 甘味料・香料無添加 ナチュラル 3kg GronG 爆買",
+   "name": "12/15までポイント15%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード 甘味料・香料無添加 ナチュラル 3kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 19980,
    "grams": 3000,
@@ -993,7 +993,7 @@
    "code": "grong_grong-184"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 風味付き 1kg 国内製造 タンパク質含有率72%以上 ベーシック GronG 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 風味付き 1kg 国内製造 タンパク質含有率72%以上 ベーシック GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 6980,
    "grams": 1000,
@@ -1008,7 +1008,7 @@
    "code": "grong_grong-499"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード 甘味料・香料無添加 ナチュラル 1kg GronG 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード 甘味料・香料無添加 ナチュラル 1kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 6980,
    "grams": 1000,
@@ -1081,6 +1081,21 @@
    "review_avg": 4.55,
    "review_count": 938,
    "code": "hogarakagenki_wpc-03"
+  },
+  {
+   "name": "ゲリラセール 15日23:59迄 ホエイ プロテイン フレーバーが選べる 900g ( WPC ビーレジェンド ホエイプロテイン 国内製造 送料無料 )",
+   "shop": "ビーレジェンド公式 プロテイン サプリメント",
+   "price": 6649,
+   "grams": 900,
+   "per_kg": 7388,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Freal-style%2Fbld0002.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/real-style_bld0002",
+   "review_avg": 4.59,
+   "review_count": 2512,
+   "code": "real-style_bld0002"
   },
   {
    "name": "DNS プロテイン ホエイ100 630g",
@@ -1158,21 +1173,6 @@
    "code": "sundrugec_4902777324265"
   },
   {
-   "name": "LINE新規登録で最大1000円オフ ホエイプロテイン フレーバーが選べる 900g ( WPC ビーレジェンド 国内製造 送料無料 )",
-   "shop": "ビーレジェンド公式 プロテイン サプリメント",
-   "price": 6999,
-   "grams": 900,
-   "per_kg": 7777,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Freal-style%2Fbld0002.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/real-style_bld0002",
-   "review_avg": 4.59,
-   "review_count": 2512,
-   "code": "real-style_bld0002"
-  },
-  {
    "name": "ホエイプロテイン WPC 700g 国産 ビタミン11種 タンパク質 オールインワン ミネラル配合 アンビーク AMBIQUE ダイエット 美味しい 爆買",
    "shop": "SOLIA SHOP Yahoo!店",
    "price": 5479,
@@ -1218,6 +1218,21 @@
    "code": "alpron_light001"
   },
   {
+   "name": "VALX バルクス ホエイプロテイン WPC 大容量 山本義徳 3kg 女性 男性",
+   "shop": "VALX ONLINE STORE",
+   "price": 23799,
+   "grams": 3000,
+   "per_kg": 7933,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalx%2Fsetc-wpc-3kg.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/valx_setc-wpc-3kg",
+   "review_avg": 4.72,
+   "review_count": 50,
+   "code": "valx_setc-wpc-3kg"
+  },
+  {
    "name": "GRASS FED WPI instant ホエイプロテイン 500ｇ 【メール便専用品】【送料無料】 GMO Free グラスフェッド 牛成長ホルモン不使用 [01] NICHIGA(ニチガ)",
    "shop": "NICHIGA(ニチガ)Yahoo!店",
    "price": 3980,
@@ -1228,8 +1243,8 @@
    "group": "WPI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnichiga%2F2020110202.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/nichiga_2020110202",
-   "review_avg": 4.53,
-   "review_count": 124,
+   "review_avg": 4.54,
+   "review_count": 125,
    "code": "nichiga_2020110202"
   },
   {
@@ -1458,7 +1473,7 @@
    "code": "soukaidrink_4560273620054"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 風味付き 3kg GronG 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 風味付き 3kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 26480,
    "grams": 3000,
@@ -1473,7 +1488,7 @@
    "code": "grong_grong-524"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 甘味料・香料無添加 ナチュラル 3kg GronG 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 甘味料・香料無添加 ナチュラル 3kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 26480,
    "grams": 3000,
@@ -1488,7 +1503,7 @@
    "code": "grong_grong-523"
   },
   {
-   "name": "12/15〜最大600円OFFクーポン｜グロング プロテイン WPI ホエイプロテイン アイソレート 1kg ハイプロテイン GronG 爆買",
+   "name": "12/15まで最大600円OFFクーポン｜グロング プロテイン WPI ホエイプロテイン アイソレート 1kg ハイプロテイン GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 9480,
    "grams": 1000,
@@ -1533,7 +1548,7 @@
    "code": "bulksports_161"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 風味付き 1kg GronG 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 風味付き 1kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 9980,
    "grams": 1000,
@@ -1548,7 +1563,7 @@
    "code": "grong_grong-496"
   },
   {
-   "name": "12/15〜ポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 甘味料・香料無添加 ナチュラル 1kg GronG 爆買",
+   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 甘味料・香料無添加 ナチュラル 1kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 9980,
    "grams": 1000,
