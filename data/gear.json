@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 06:48",
+ "updated": "2026-12-16 06:56",
  "items": [
   {
    "name": "【今使えるクーポン有】最新改良版 ダンベル 可変式 10kg 2個セット 合計20kg ダンベルセット 筋トレ ダンベルプレート バーベル 鉄アレイ",
@@ -54,7 +54,7 @@
    "code": "lysin_flexbell32i-2"
   },
   {
-   "name": "ダンベル 可変式 40kg 40キロ 2個セット 可変式ダンベル 40kg 多機能 アジャスタブル ダンベルセット 40kg",
+   "name": "ダンベル 可変式 40kg 40キロ 2個セット 可変式ダンベル 40kg 多機能 アジャスタブル ダンベルセット 40kg 超PayPay祭",
    "shop": "H2brothers",
    "price": 33980,
    "category": "ダンベル",
@@ -80,7 +80,7 @@
    "code": "shimi-store_hs201808082"
   },
   {
-   "name": "ダンベル 可変式 20kg 2個セット 可変式ダンベル 24kg 多機能 アジャスタブル ダンベルセット 2年保証",
+   "name": "ダンベル 可変式 20kg 2個セット 可変式ダンベル 24kg 多機能 アジャスタブル ダンベルセット 2年保証 超PayPay祭",
    "shop": "H2brothers",
    "price": 20980,
    "category": "ダンベル",
@@ -158,7 +158,7 @@
    "code": "risecreation_c0112"
   },
   {
-   "name": "可変式ダンベル 40kg 2個セット 32kg 36kg ダンベル 可変式 2個セット 40kg アジャスタブル ダンベルセット",
+   "name": "可変式ダンベル 40kg 2個セット 32kg 36kg ダンベル 可変式 2個セット 40kg アジャスタブル ダンベルセット 超PayPay祭",
    "shop": "H2brothers",
    "price": 35980,
    "category": "ダンベル",
@@ -223,7 +223,7 @@
    "code": "shimi-store_hs201808081"
   },
   {
-   "name": "ダンベル 可変式ダンベル 24kg 可変式ダンベル20kg 2個セット アジャスタブル ダンベルセット 2年保証",
+   "name": "ダンベル 可変式ダンベル 24kg 可変式ダンベル20kg 2個セット アジャスタブル ダンベルセット 2年保証 超PayPay祭",
    "shop": "H2brothers",
    "price": 22980,
    "category": "ダンベル",
@@ -327,6 +327,19 @@
    "code": "kt-zkshop_de072"
   },
   {
+   "name": "ダンベル 可変式 20kg 40kg ダンベルセット 2個セット 2セット バーベル プレート 可変ダンベル カラーダンベル 筋トレグッズ 重さ調節 筋トレ 鉄アレイ 自宅",
+   "shop": "アカネA SHOP",
+   "price": 5280,
+   "category": "ダンベル",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakaneashop%2Fde145.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/akaneashop_de145",
+   "review_avg": 4.47,
+   "review_count": 60,
+   "code": "akaneashop_de145"
+  },
+  {
    "name": "（レビュー投稿で2年保証） ダンベル フレックスベル 2kg刻み 32kg 1個 可変式ダンベル 正規品",
    "shop": "ライシン Yahoo!店",
    "price": 37400,
@@ -338,19 +351,6 @@
    "review_avg": 4.9,
    "review_count": 59,
    "code": "lysin_flexbell32i"
-  },
-  {
-   "name": "ダンベル 可変式 20kg 40kg ダンベルセット 2個セット 2セット バーベル プレート 可変ダンベル カラーダンベル 筋トレグッズ 重さ調節 筋トレ 鉄アレイ 自宅",
-   "shop": "アカネA SHOP",
-   "price": 5280,
-   "category": "ダンベル",
-   "kg": null,
-   "per_kg": null,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fakaneashop%2Fde145.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/akaneashop_de145",
-   "review_avg": 4.47,
-   "review_count": 59,
-   "code": "akaneashop_de145"
   },
   {
    "name": "可変式ダンベル ダンベル 可変式 40kg 2個セット アジャスタブルダンベル 重量調節 3.0 〜 40.5kg 27段階 筋トレ ウエイト トレーニング 1年保証 送料無料",
@@ -405,7 +405,7 @@
    "code": "shimi-store_wppd5kg2"
   },
   {
-   "name": "12/15までポイント5%＋限定クーポン｜グロング ダンベル 可変式 24kg×２個セット 可変式ダンベル 15段階 簡単調節 可変ダンベル アジャスタブルダンベル 筋トレ",
+   "name": "12/18〜ポイント5%＋限定クーポン｜グロング ダンベル 可変式 24kg×２個セット 可変式ダンベル 15段階 簡単調節 可変ダンベル アジャスタブルダンベル 筋トレ",
    "shop": "GronG Yahoo!店",
    "price": 19980,
    "category": "ダンベル",
@@ -511,7 +511,7 @@
   {
    "name": "ダンベル 5kg 2個セット カラーダンベル 筋トレ メンズ レディース 女性 鉄アレイ トレーニング エクササイズ ダイエット フィットネス 器具 二の腕 おしゃれ",
    "shop": "WEIMALL公式ストア Yahoo!店",
-   "price": 3690,
+   "price": 3880,
    "category": "ダンベル",
    "kg": null,
    "per_kg": null,
@@ -600,7 +600,7 @@
    "code": "cincshop_cinc-y-0912"
   },
   {
-   "name": "12/15までポイント10%＋限定クーポン｜グロング ヨガマット 10mm ストレッチマット 筋トレマット トレーニングマット ピラティスマット ケース付き GronG 爆買",
+   "name": "12/18〜ポイント10%＋限定クーポン｜グロング ヨガマット 10mm ストレッチマット 筋トレマット トレーニングマット ピラティスマット ケース付き GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 2180,
    "category": "トレーニングマット",
@@ -622,13 +622,13 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshoerepair-tokyo%2F3084outlet.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/shoerepair-tokyo_3084outlet",
    "review_avg": 4.65,
-   "review_count": 2946,
+   "review_count": 2948,
    "code": "shoerepair-tokyo_3084outlet"
   },
   {
    "name": "ヨガマット 10mm 厚手 幅広 ケース 収納ケース付き ストレッチ 滑らない ストレッチマット 1cm 防音 衝撃吸収 ピラティス ホットヨガ トレーニング",
    "shop": "WEIMALL公式ストア Yahoo!店",
-   "price": 1670,
+   "price": 1780,
    "category": "トレーニングマット",
    "kg": null,
    "per_kg": null,
@@ -821,7 +821,7 @@
    "code": "systemstyle_10-03-01"
   },
   {
-   "name": "【今使えるクーポン有】踏み台昇降 ステップ台 ステッパー フィットネス器具 フィットネス 自宅トレーニング 有酸素運動 高さ調整 家庭用 初心者 マット付き",
+   "name": "【500円OFFクーポン】踏み台昇降 ステップ台 ステッパー フィットネス器具 フィットネス 自宅トレーニング 有酸素運動 高さ調整 家庭用 初心者 マット付き",
    "shop": "atRise Yahoo!店",
    "price": 9980,
    "category": "トレーニングマット",
@@ -873,7 +873,7 @@
    "code": "yoga-pi_yw11121"
   },
   {
-   "name": "【今使えるクーポン有】踏み台昇降 ステップ台 ステッパー フィットネス器具 フィットネス 自宅トレーニング 有酸素運動 高さ調整 家庭用 初心者 マット付き",
+   "name": "【500円OFFクーポン】踏み台昇降 ステップ台 ステッパー フィットネス器具 フィットネス 自宅トレーニング 有酸素運動 高さ調整 家庭用 初心者 マット付き",
    "shop": "atRise Yahoo!店",
    "price": 5980,
    "category": "トレーニングマット",
@@ -1016,6 +1016,19 @@
    "code": "progolf_45440160"
   },
   {
+   "name": "防音マット 防音シート P防振マット 厚さ10mm 455mm×910mm 1枚 日本製 防振マット 遮音マット 防音材 防振 騒音対策 床 衝撃吸収 足音 楽器 ピアノ 屋外 最強",
+   "shop": "防音専門 ピアリビング",
+   "price": 4400,
+   "category": "トレーニングマット",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fpialiving%2F06006.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/pialiving_06006",
+   "review_avg": 4.35,
+   "review_count": 175,
+   "code": "pialiving_06006"
+  },
+  {
    "name": "ヨガタオル ヨガマット ヨガラグ ヨガ マット タオル おしゃれ ホットヨガ エクササイズ 滑らない 滑り止め 付き 軽い 洗える 吸水 速乾",
    "shop": "ワンズショップ",
    "price": 1170,
@@ -1068,7 +1081,7 @@
    "code": "pickupplazashop_yogam2"
   },
   {
-   "name": "ヨガマット ケース バッグ ヨガ バッグばっぐ 人気 おすすめ",
+   "name": "ヨガマット ケース バッグ ヨガ バッグばっぐ 人気 おすすめ 収納ケース ヨガマットバッグ 筒型 ナイロン 6mm 8mm 大 小 スポーツバッグ 持ち運び ANATMAN",
    "shop": "Only Value",
    "price": 598,
    "category": "トレーニングマット",
@@ -1141,8 +1154,8 @@
    "per_kg": null,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcincshop%2Fcinc-y-2661.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/cincshop_cinc-y-2661",
-   "review_avg": 4.05,
-   "review_count": 139,
+   "review_avg": 4.06,
+   "review_count": 140,
    "code": "cincshop_cinc-y-2661"
   },
   {
@@ -1172,7 +1185,7 @@
    "code": "puravida_401234002"
   },
   {
-   "name": "ヨガタオル 滑らない 滑り止め ヨガラグ 洗える ヨガマット 収納ケース付き ホットヨガ 速乾 吸収 大判",
+   "name": "ヨガタオル 滑らない 滑り止め ヨガラグ 洗える ヨガマット 収納ケース付き ホットヨガ 速乾 吸収 大判 超PayPay祭",
    "shop": "H2brothers",
    "price": 1580,
    "category": "トレーニングマット",
@@ -1237,6 +1250,19 @@
    "code": "ksplanning_86386"
   },
   {
+   "name": "【3980~】 シャクティ指圧マット ヨガマット 指圧スパイクマット リラックス 血行促進 睡眠 マッサージ 洗濯可能 ヨガ フィットネス 自宅 室内",
+   "shop": "ラッシュモール",
+   "price": 5980,
+   "category": "トレーニングマット",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frush-mall%2Fshakti-yogamat001.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/rush-mall_shakti-yogamat001",
+   "review_avg": 4.28,
+   "review_count": 123,
+   "code": "rush-mall_shakti-yogamat001"
+  },
+  {
    "name": "★期間限定価格 12/17まで★ BARWING ルームランナー 専用 マット ランニングマシン ウォーキング フィットネス ぶら下がり健康器",
    "shop": "YouTen Yahoo!ショッピング店",
    "price": 5070,
@@ -1250,20 +1276,7 @@
    "code": "amj_bw-mta"
   },
   {
-   "name": "【3980~】 シャクティ指圧マット ヨガマット 指圧スパイクマット リラックス 血行促進 睡眠 マッサージ 洗濯可能 ヨガ フィットネス 自宅 室内",
-   "shop": "ラッシュモール",
-   "price": 5980,
-   "category": "トレーニングマット",
-   "kg": null,
-   "per_kg": null,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frush-mall%2Fshakti-yogamat001.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/rush-mall_shakti-yogamat001",
-   "review_avg": 4.27,
-   "review_count": 121,
-   "code": "rush-mall_shakti-yogamat001"
-  },
-  {
-   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング プッシュアップバー 腕立て伏せ 筋力トレーニング ブラック GronG 爆買",
+   "name": "12/18〜ポイント10%＋最大600円OFFクーポン｜グロング プッシュアップバー 腕立て伏せ 筋力トレーニング ブラック GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 1480,
    "category": "プッシュアップバー",
@@ -2199,19 +2212,6 @@
    "code": "sport-kuiyouo_powergrip"
   },
   {
-   "name": "リストストラップ 両面滑り止め リフティングストラップ 握力の補助 鍛えたい部位の集中 トレーニング 懸垂 筋トレ MDM(ブラック+レッド)",
-   "shop": "スピード発送 ホリック",
-   "price": 1480,
-   "category": "リストストラップ",
-   "kg": null,
-   "per_kg": null,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fhorikku%2F2b8grtqgxt.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/horikku_2b8grtqgxt",
-   "review_avg": 4.14,
-   "review_count": 7,
-   "code": "horikku_2b8grtqgxt"
-  },
-  {
    "name": "ウェイトトレーニング リストラップ 筋トレ ジム グローブ 手首 固定 保護 スポーツ 通気性 手袋 握力補助 洗える 男女兼用",
    "shop": "吉高ネットショップ",
    "price": 1499,
@@ -2303,6 +2303,19 @@
    "code": "angie_emliftstr"
   },
   {
+   "name": "パワーグリップ トレーニンググローブ 筋トレ グローブ リストラップ リストストラップ ジム 本革 ベーシック",
+   "shop": "ジパング公式 インソール ボクサーパンツ専門店",
+   "price": 2480,
+   "category": "リストストラップ",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fzipangcom%2Fzipang00283.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/zipangcom_zipang00283",
+   "review_avg": 4.25,
+   "review_count": 4,
+   "code": "zipangcom_zipang00283"
+  },
+  {
    "name": "EmSベルト ジェル不要 腹筋マシン 筋トレ器具 筋肉刺激 腹筋器具 フィットネスマシーン トレーニングベルト スリミングベルト 【PL保険加入済み製品・安心】",
    "shop": "明誠ショップ",
    "price": 2580,
@@ -2338,11 +2351,11 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Faranet%2Fb1k10fjhu.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/aranet_b1k10fjhu",
    "review_avg": 4.26,
-   "review_count": 485,
+   "review_count": 486,
    "code": "aranet_b1k10fjhu"
   },
   {
-   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング ウエイト ベルト トレーニングベルト 腹筋 リフティングベルト サポーター 筋トレ GronG 爆買",
+   "name": "12/18〜ポイント10%＋最大600円OFFクーポン｜グロング ウエイト ベルト トレーニングベルト 腹筋 リフティングベルト サポーター 筋トレ GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 2000,
    "category": "トレーニングベルト",
@@ -2598,7 +2611,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftoripurusss%2Faows.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/toripurusss_aows",
    "review_avg": 4.58,
-   "review_count": 52,
+   "review_count": 53,
    "code": "toripurusss_aows"
   },
   {
@@ -2732,7 +2745,7 @@
    "code": "fitnessshop-y_ggp-g3368"
   },
   {
-   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング プロテインシェイカー 食洗機対応 600ml GronG 爆買",
+   "name": "12/18〜ポイント10%＋最大600円OFFクーポン｜グロング プロテインシェイカー 食洗機対応 600ml GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 980,
    "category": "シェイカー",
@@ -2745,7 +2758,7 @@
    "code": "grong_grong-515"
   },
   {
-   "name": "12/15までポイント10%＋最大600円OFFクーポン｜グロング プロテインシェイカー 食洗機対応 600ml 2個セット GronG 爆買",
+   "name": "12/18〜ポイント10%＋最大600円OFFクーポン｜グロング プロテインシェイカー 食洗機対応 600ml 2個セット GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 1480,
    "category": "シェイカー",
@@ -2825,7 +2838,7 @@
   {
    "name": "プロテイン 人工甘味料不使用 福袋  Wプロテイン tive（ティブ）選べる4個入り(500g×4) シェイカー付  爆買",
    "shop": "美味しさは元気の源 自然の館",
-   "price": 11111,
+   "price": 15000,
    "category": "シェイカー",
    "kg": null,
    "per_kg": null,
@@ -2836,7 +2849,7 @@
    "code": "shizennoyakata_hpsevenbox-t"
   },
   {
-   "name": "12/15まで最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード シェイカー セット 風味付き 1kg GronG 爆買",
+   "name": "12/18〜最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード シェイカー セット 風味付き 1kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 7480,
    "category": "シェイカー",
@@ -2927,7 +2940,7 @@
    "code": "lafitte_smartshake-original"
   },
   {
-   "name": "12/15まで最大600円OFFクーポン｜グロング プロテインシェイカー ブラック 500ml GronG 爆買",
+   "name": "12/18〜最大600円OFFクーポン｜グロング プロテインシェイカー ブラック 500ml GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 980,
    "category": "シェイカー",
@@ -2979,7 +2992,7 @@
    "code": "cscjp_8600hu10y01-300"
   },
   {
-   "name": "12/15まで最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード シェイカー セット 風味付き 3kg GronG 爆買",
+   "name": "12/18〜最大600円OFFクーポン｜グロング ホエイプロテイン100 スタンダード シェイカー セット 風味付き 3kg GronG 爆買",
    "shop": "GronG Yahoo!店",
    "price": 20480,
    "category": "シェイカー",
