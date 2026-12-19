@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 06:20",
+ "updated": "2026-12-20 06:16",
  "sample": false,
  "items": [
   {
@@ -43,8 +43,8 @@
    "group": "その他",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fsmpfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_smpfl-ch",
-   "review_avg": 4.21,
-   "review_count": 78,
+   "review_avg": 4.22,
+   "review_count": 79,
    "code": "x-plosion_smpfl-ch"
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-771",
    "review_avg": 4.52,
-   "review_count": 627,
+   "review_count": 628,
    "code": "grong_grong-771"
   },
   {
@@ -164,7 +164,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnippon-shinyaku%2F4522b1.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/nippon-shinyaku_4522b1",
    "review_avg": 4.4,
-   "review_count": 237,
+   "review_count": 239,
    "code": "nippon-shinyaku_4522b1"
   },
   {
@@ -179,7 +179,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-prs.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-prs",
    "review_avg": 4.36,
-   "review_count": 440,
+   "review_count": 442,
    "code": "virginbeautyshop_ta-the-prs"
   },
   {
@@ -313,8 +313,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbabycresco%2Fambique-17.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/babycresco_ambique-17",
-   "review_avg": 4.54,
-   "review_count": 741,
+   "review_avg": 4.55,
+   "review_count": 743,
    "code": "babycresco_ambique-17"
   },
   {
@@ -329,7 +329,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4902777308388.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sundrugec_4902777308388",
    "review_avg": 4.6,
-   "review_count": 1239,
+   "review_count": 1240,
    "code": "sundrugec_4902777308388"
   },
   {
@@ -359,7 +359,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-ch",
    "review_avg": 4.65,
-   "review_count": 3239,
+   "review_count": 3243,
    "code": "x-plosion_wpcfl-ch"
   },
   {
@@ -389,7 +389,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-mo.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-mo",
    "review_avg": 4.49,
-   "review_count": 400,
+   "review_count": 401,
    "code": "x-plosion_wpcfl-mo"
   },
   {
@@ -406,21 +406,6 @@
    "review_avg": 4.52,
    "review_count": 399,
    "code": "x-plosion_wpcfl-fr"
-  },
-  {
-   "name": "エクスプロージョン WPC 3kg ブルーベリー味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": 71.3,
-   "per_kg_protein": 6447,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-bb.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-bb",
-   "review_avg": 4.57,
-   "review_count": 385,
-   "code": "x-plosion_wpcfl-bb"
   },
   {
    "name": "エクスプロージョン WPC 3kg キャラメルホワイトチョコ味 100%ホエイプロテイン 大容量",
@@ -509,7 +494,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-bo.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-bo",
    "review_avg": 4.38,
-   "review_count": 205,
+   "review_count": 206,
    "code": "x-plosion_wpcfl-bo"
   },
   {
@@ -659,7 +644,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnippon-shinyaku%2F454b.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/nippon-shinyaku_454b",
    "review_avg": 4.73,
-   "review_count": 374,
+   "review_count": 376,
    "code": "nippon-shinyaku_454b"
   },
   {
@@ -704,7 +689,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnippon-shinyaku%2F4540b01.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/nippon-shinyaku_4540b01",
    "review_avg": 4.78,
-   "review_count": 76,
+   "review_count": 78,
    "code": "nippon-shinyaku_4540b01"
   },
   {
@@ -734,7 +719,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-184.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-184",
    "review_avg": 4.43,
-   "review_count": 6674,
+   "review_count": 6676,
    "code": "grong_grong-184"
   },
   {
@@ -764,7 +749,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-pr.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-pr",
    "review_avg": 4.46,
-   "review_count": 3028,
+   "review_count": 3029,
    "code": "virginbeautyshop_ta-the-pr"
   },
   {
@@ -778,8 +763,8 @@
    "group": "ホエイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fperform-milim%2Fjakswhey.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/perform-milim_jakswhey",
-   "review_avg": 4.58,
-   "review_count": 523,
+   "review_avg": 4.57,
+   "review_count": 524,
    "code": "perform-milim_jakswhey"
   },
   {
@@ -809,7 +794,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-399.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-399",
    "review_avg": 4.53,
-   "review_count": 7449,
+   "review_count": 7450,
    "code": "grong_grong-399"
   },
   {
@@ -1353,21 +1338,6 @@
    "code": "soukaidrink_4902777302102"
   },
   {
-   "name": "【3点で10%OFF】九州アミノシェイク ソイプロテイン 無添加 人工甘味料不使用 国産大豆 300g 置き換え ダイエット 高たんぱく 女性",
-   "shop": "すなお食堂",
-   "price": 2533,
-   "grams": 300,
-   "per_kg": 8443,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ソイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunao-syokudou%2Fkas.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/sunao-syokudou_kas",
-   "review_avg": 4.69,
-   "review_count": 295,
-   "code": "sunao-syokudou_kas"
-  },
-  {
    "name": "クレバー ウエイトダウン WPI ホエイプロテイン 2倍サイズ 630g (全国一律送料無料) 高タンパク 低糖質 ダイエット 減量 置き換え スリム 女性 男性 プロテイン",
    "shop": "キャンディコムウェア",
    "price": 5378,
@@ -1546,6 +1516,21 @@
    "review_avg": 4.58,
    "review_count": 33,
    "code": "grong_grong-709"
+  },
+  {
+   "name": "【3点で10%OFF】九州アミノシェイク ソイプロテイン 無添加 人工甘味料不使用 国産大豆 300g 置き換え ダイエット 高たんぱく 女性",
+   "shop": "すなお食堂",
+   "price": 2980,
+   "grams": 300,
+   "per_kg": 9933,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ソイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunao-syokudou%2Fkas.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/sunao-syokudou_kas",
+   "review_avg": 4.69,
+   "review_count": 295,
+   "code": "sunao-syokudou_kas"
   },
   {
    "name": "ポイント10%＋最大600円OFFクーポン｜グロング ホエイプロテイン100 WPI CFM製法 風味付き 1kg GronG 爆買",
