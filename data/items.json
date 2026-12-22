@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 06:26",
+ "updated": "2026-12-23 06:23",
  "sample": false,
  "items": [
   {
@@ -13,8 +13,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-770.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-770",
-   "review_avg": 4.51,
-   "review_count": 72,
+   "review_avg": 4.52,
+   "review_count": 73,
    "code": "grong_grong-770"
   },
   {
@@ -43,8 +43,8 @@
    "group": "その他",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fsmpfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_smpfl-ch",
-   "review_avg": 4.22,
-   "review_count": 80,
+   "review_avg": 4.21,
+   "review_count": 81,
    "code": "x-plosion_smpfl-ch"
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-771",
    "review_avg": 4.52,
-   "review_count": 631,
+   "review_count": 634,
    "code": "grong_grong-771"
   },
   {
@@ -149,7 +149,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-715",
    "review_avg": 4.4,
-   "review_count": 805,
+   "review_count": 806,
    "code": "grong_grong-715"
   },
   {
@@ -163,8 +163,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-02.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/libertylife_s-soy-02",
-   "review_avg": 4.35,
-   "review_count": 155,
+   "review_avg": 4.36,
+   "review_count": 157,
    "code": "libertylife_s-soy-02"
   },
   {
@@ -179,7 +179,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-prs.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-prs",
    "review_avg": 4.36,
-   "review_count": 444,
+   "review_count": 445,
    "code": "virginbeautyshop_ta-the-prs"
   },
   {
@@ -268,8 +268,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnippon-shinyaku%2F4522b1.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/nippon-shinyaku_4522b1",
-   "review_avg": 4.4,
-   "review_count": 242,
+   "review_avg": 4.41,
+   "review_count": 243,
    "code": "nippon-shinyaku_4522b1"
   },
   {
@@ -344,7 +344,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-ch",
    "review_avg": 4.65,
-   "review_count": 3247,
+   "review_count": 3253,
    "code": "x-plosion_wpcfl-ch"
   },
   {
@@ -363,6 +363,21 @@
    "code": "x-plosion_wpcfl-co"
   },
   {
+   "name": "エクスプロージョン WPC 3kg フルーツオレ味 100%ホエイプロテイン 大容量",
+   "shop": "X-PLOSION Yahoo!店",
+   "price": 13790,
+   "grams": 3000,
+   "per_kg": 4597,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-fr.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-fr",
+   "review_avg": 4.51,
+   "review_count": 401,
+   "code": "x-plosion_wpcfl-fr"
+  },
+  {
    "name": "エクスプロージョン WPC 3kg 抹茶オレ味 100%ホエイプロテイン 大容量",
    "shop": "X-PLOSION Yahoo!店",
    "price": 13790,
@@ -376,21 +391,6 @@
    "review_avg": 4.49,
    "review_count": 401,
    "code": "x-plosion_wpcfl-mo"
-  },
-  {
-   "name": "エクスプロージョン WPC 3kg フルーツオレ味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-fr.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-fr",
-   "review_avg": 4.52,
-   "review_count": 400,
-   "code": "x-plosion_wpcfl-fr"
   },
   {
    "name": "エクスプロージョン WPC 3kg キャラメルホワイトチョコ味 100%ホエイプロテイン 大容量",
@@ -583,8 +583,8 @@
    "group": "ホエイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-mng.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-mng",
-   "review_avg": 4.15,
-   "review_count": 47,
+   "review_avg": 4.13,
+   "review_count": 48,
    "code": "x-plosion_wpcfl-mng"
   },
   {
@@ -719,7 +719,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-pr.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-pr",
    "review_avg": 4.46,
-   "review_count": 3030,
+   "review_count": 3031,
    "code": "virginbeautyshop_ta-the-pr"
   },
   {
@@ -839,7 +839,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-399.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-399",
    "review_avg": 4.53,
-   "review_count": 7451,
+   "review_count": 7452,
    "code": "grong_grong-399"
   },
   {
@@ -1528,8 +1528,8 @@
    "group": "WPI",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvalx%2Fv002001.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/valx_v002001",
-   "review_avg": 4.51,
-   "review_count": 87,
+   "review_avg": 4.5,
+   "review_count": 88,
    "code": "valx_v002001"
   },
   {
