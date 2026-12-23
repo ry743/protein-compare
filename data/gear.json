@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 06:23",
+ "updated": "2026-12-24 06:25",
  "items": [
   {
    "name": "【今使えるクーポン有】最新改良版 ダンベル 可変式 10kg 2個セット 合計20kg ダンベルセット 筋トレ ダンベルプレート バーベル 鉄アレイ",
@@ -37,7 +37,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshimi-store%2Fhs201808087.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/shimi-store_hs201808087",
    "review_avg": 4.57,
-   "review_count": 523,
+   "review_count": 524,
    "code": "shimi-store_hs201808087"
   },
   {
@@ -141,7 +141,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flysin%2Fprover415-2.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/lysin_prover415-2",
    "review_avg": 4.78,
-   "review_count": 184,
+   "review_count": 185,
    "code": "lysin_prover415-2"
   },
   {
@@ -167,7 +167,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenton-store%2Fdanberu2-80kg.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/tenton-store_danberu2-80kg",
    "review_avg": 4.79,
-   "review_count": 168,
+   "review_count": 169,
    "code": "tenton-store_danberu2-80kg"
   },
   {
@@ -262,6 +262,19 @@
    "code": "tenton-store_polydumbbell-40n"
   },
   {
+   "name": "ダンベル 可変式 20kg 40kg 可変式ダンベル 40kg 2個セット 多機能 可変ダンベルセット バーベル シャフト",
+   "shop": "H2brothers",
+   "price": 6980,
+   "category": "ダンベル",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenton-store%2Fpolydumbbellhex-40.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/tenton-store_polydumbbellhex-40",
+   "review_avg": 4.44,
+   "review_count": 90,
+   "code": "tenton-store_polydumbbellhex-40"
+  },
+  {
    "name": "ダンベル 可変式 10kg 2個セット合計 20kg 筋トレ グッズ ダンベルセット ウエイト 鉄アレイ プレート 筋力トレーニング 器具 1年保証 送料無料",
    "shop": "bargainprice",
    "price": 3850,
@@ -273,19 +286,6 @@
    "review_avg": 4.17,
    "review_count": 90,
    "code": "onedollar8_ys-a08277"
-  },
-  {
-   "name": "ダンベル 可変式 20kg 40kg 可変式ダンベル 40kg 2個セット 多機能 可変ダンベルセット バーベル シャフト",
-   "shop": "H2brothers",
-   "price": 6980,
-   "category": "ダンベル",
-   "kg": null,
-   "per_kg": null,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ftenton-store%2Fpolydumbbellhex-40.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/tenton-store_polydumbbellhex-40",
-   "review_avg": 4.44,
-   "review_count": 89,
-   "code": "tenton-store_polydumbbellhex-40"
   },
   {
    "name": "可変式ダンベル ダンベル 可変式 40kg 可変式ダンベル 2個セット 20kg ダンベルセット 10kg 5kg 自宅 筋トレ トレーニング バーベル 可変 バーベルセット",
@@ -405,6 +405,19 @@
    "code": "shimi-store_wppd5kg2"
   },
   {
+   "name": "ダンベル 可変式 1.5kg〜15kg  5kg 10kg 15kg 10kg 2個セット 筋トレ 自宅 室内 屋内 トレーニング 器具 可変式ダンベル",
+   "shop": "Earth Wing",
+   "price": 2690,
+   "category": "ダンベル",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiscount-spirits2%2F000000122901-copy.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/discount-spirits2_000000122901-copy",
+   "review_avg": 4.26,
+   "review_count": 39,
+   "code": "discount-spirits2_000000122901-copy"
+  },
+  {
    "name": "12/25〜ポイント5%＋限定クーポン｜グロング ダンベル 可変式 24kg×２個セット 可変式ダンベル 15段階 簡単調節 可変ダンベル アジャスタブルダンベル 筋トレ",
    "shop": "GronG Yahoo!店",
    "price": 19980,
@@ -416,19 +429,6 @@
    "review_avg": 4.61,
    "review_count": 38,
    "code": "grong_grong-712"
-  },
-  {
-   "name": "ダンベル 可変式 1.5kg〜15kg  5kg 10kg 15kg 10kg 2個セット 筋トレ 自宅 室内 屋内 トレーニング 器具 可変式ダンベル",
-   "shop": "Earth Wing",
-   "price": 2690,
-   "category": "ダンベル",
-   "kg": null,
-   "per_kg": null,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fdiscount-spirits2%2F000000122901-copy.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/discount-spirits2_000000122901-copy",
-   "review_avg": 4.26,
-   "review_count": 38,
-   "code": "discount-spirits2_000000122901-copy"
   },
   {
    "name": "ダンベル 可変式 20kg 40kg 2個セット 可変式ダンベル ダンベルセット 筋トレ バーベル 鉄アレイ プレート 筋力トレーニング ダンベルプレート 女性 筋トレ 自宅",
@@ -557,7 +557,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsuper-sports%2Ffm.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/super-sports_fm",
    "review_avg": 4.61,
-   "review_count": 201,
+   "review_count": 202,
    "code": "super-sports_fm"
   },
   {
@@ -713,7 +713,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Frisecreation%2Fc084.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/risecreation_c084",
    "review_avg": 4.45,
-   "review_count": 740,
+   "review_count": 741,
    "code": "risecreation_c084"
   },
   {
@@ -758,14 +758,14 @@
   {
    "name": "ヨガマット TPE 8mm ダイエット ピラティス エクササイズ トレーニング ストレッチ 厚め 撥水 panus パナス おすすめ 人気 さくらの森",
    "shop": "さくらの森 ヤフー店",
-   "price": 2980,
+   "price": 3680,
    "category": "トレーニングマット",
    "kg": null,
    "per_kg": null,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsakura-forest%2F45898147514.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sakura-forest_45898147514",
    "review_avg": 4.67,
-   "review_count": 410,
+   "review_count": 412,
    "code": "sakura-forest_45898147514"
   },
   {
@@ -803,8 +803,8 @@
    "per_kg": null,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsystemstyle%2F10-03-01.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/systemstyle_10-03-01",
-   "review_avg": 4.39,
-   "review_count": 323,
+   "review_avg": 4.4,
+   "review_count": 324,
    "code": "systemstyle_10-03-01"
   },
   {
@@ -869,7 +869,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fshoerepair-tokyo%2F15outlet.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/shoerepair-tokyo_15outlet",
    "review_avg": 4.68,
-   "review_count": 215,
+   "review_count": 216,
    "code": "shoerepair-tokyo_15outlet"
   },
   {
@@ -1198,9 +1198,9 @@
    "code": "puravida_401105017"
   },
   {
-   "name": "★期間限定価格 12/23まで★ ヨガマット トレーニングマット 幅90cm長さ200cm 痛くない 15mm エクササイズ 高密度NBR ピラティス",
+   "name": "ヨガマット トレーニングマット 幅90cm長さ200cm 痛くない 15mm エクササイズ マット 高密度NBR ピラティス",
    "shop": "YouTen Yahoo!ショッピング店",
-   "price": 4030,
+   "price": 4080,
    "category": "トレーニングマット",
    "kg": null,
    "per_kg": null,
@@ -1250,9 +1250,9 @@
    "code": "rush-mall_shakti-yogamat001"
   },
   {
-   "name": "★期間限定価格 12/23まで★ BARWING ルームランナー 専用 マット ランニングマシン ウォーキング フィットネス ぶら下がり健康器",
+   "name": "BARWING ルームランナー 専用 マット ランニングマシン ウォーキング フィットネス ぶら下がり健康器 ヨガマット フラットベンチにも",
    "shop": "YouTen Yahoo!ショッピング店",
-   "price": 5070,
+   "price": 5080,
    "category": "トレーニングマット",
    "kg": null,
    "per_kg": null,
@@ -1285,7 +1285,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-507.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-507",
    "review_avg": 4.57,
-   "review_count": 335,
+   "review_count": 336,
    "code": "grong_grong-507"
   },
   {
@@ -1302,16 +1302,16 @@
    "code": "tcconlineshop_atyc-012"
   },
   {
-   "name": "★期間限定価格 12/23まで★ ぶら下がり健康器 BARWING 高さ調整14段階 プッシュアップバー搭載 懸垂 マルチジム 懸垂マシン",
+   "name": "ぶら下がり健康器 BARWING 高さ調整14段階 プッシュアップバー搭載 懸垂 マルチジム 懸垂マシン チンニング 筋トレ",
    "shop": "YouTen Yahoo!ショッピング店",
-   "price": 7670,
+   "price": 7580,
    "category": "プッシュアップバー",
    "kg": null,
    "per_kg": null,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Famj%2Fbw-bls09-bk.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/amj_bw-bls09-bk",
    "review_avg": 4.56,
-   "review_count": 248,
+   "review_count": 249,
    "code": "amj_bw-bls09-bk"
   },
   {
@@ -1549,19 +1549,6 @@
    "code": "iofficejp_n509p307478"
   },
   {
-   "name": "プッシュアップバー　腕立て 室内運動　トレーニング MN009",
-   "shop": "SPO-SPO",
-   "price": 1408,
-   "category": "プッシュアップバー",
-   "kg": null,
-   "per_kg": null,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fspo-spo%2Fmxb1dnidrc.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/spo-spo_mxb1dnidrc",
-   "review_avg": 5,
-   "review_count": 5,
-   "code": "spo-spo_mxb1dnidrc"
-  },
-  {
    "name": "プッシュアップバー 腕立て伏せ 筋トレ 宅トレ トレーニング器具 ダイエット 自宅トレ 腕立て ボディメイク トレーニング",
    "shop": "セレクトワン",
    "price": 1000,
@@ -1573,6 +1560,19 @@
    "review_avg": 4.8,
    "review_count": 5,
    "code": "hiropro8_207-1"
+  },
+  {
+   "name": "プッシュアップバー　腕立て 室内運動　トレーニング MN009",
+   "shop": "SPO-SPO",
+   "price": 1408,
+   "category": "プッシュアップバー",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fspo-spo%2Fmxb1dnidrc.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/spo-spo_mxb1dnidrc",
+   "review_avg": 5,
+   "review_count": 5,
+   "code": "spo-spo_mxb1dnidrc"
   },
   {
    "name": "アディダス adidas 健康・ボディケアアクセサリー  プレミアムプッシュアップバー ADAC-12233 ADAC12233",
@@ -1731,6 +1731,19 @@
    "code": "dwshop_deo-pg-001-jp"
   },
   {
+   "name": "FERRY リストラップ ウエイトトレーニング 筋トレ 手首固定 60cm（2枚組）リストストラップ トレーニング グローブ バーベル ベンチプレス 手首保護",
+   "shop": "FERRY WEB STORE Yahoo!店",
+   "price": 990,
+   "category": "リストストラップ",
+   "kg": null,
+   "per_kg": null,
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweb-store%2Fsfa-sf10.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/web-store_sfa-sf10",
+   "review_avg": 4.57,
+   "review_count": 115,
+   "code": "web-store_sfa-sf10"
+  },
+  {
    "name": "トレーニンググローブ 筋トレグッズ リストラップ 筋トレ グローブ パワーグリップ ウエイトトレーニング 筋トレグローブ ジム   gym グリップ リストストラップ",
    "shop": "TREND STREET Yahoo!店",
    "price": 1247,
@@ -1742,19 +1755,6 @@
    "review_avg": 4.33,
    "review_count": 114,
    "code": "trendst_empt-traingb"
-  },
-  {
-   "name": "FERRY リストラップ ウエイトトレーニング 筋トレ 手首固定 60cm（2枚組）リストストラップ トレーニング グローブ バーベル ベンチプレス 手首保護",
-   "shop": "FERRY WEB STORE Yahoo!店",
-   "price": 990,
-   "category": "リストストラップ",
-   "kg": null,
-   "per_kg": null,
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fweb-store%2Fsfa-sf10.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/web-store_sfa-sf10",
-   "review_avg": 4.57,
-   "review_count": 114,
-   "code": "web-store_sfa-sf10"
   },
   {
    "name": "パワーグリップ 筋トレ 手首 懸垂 握力 パワーストラップ リストストラップ トレーニング 筋トレ 男性 女性  男女兼用",
@@ -2273,11 +2273,11 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmeiseishop%2F1358a1.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/meiseishop_1358a1",
    "review_avg": 4.25,
-   "review_count": 2210,
+   "review_count": 2212,
    "code": "meiseishop_1358a1"
   },
   {
-   "name": "SIXPAD公式 コアベルト2 EMS 腹筋 腹筋ベルト 体幹 背筋 ながらトレーニング EMS シックスパッド バレンタインギフト 専用コントローラー付 超PayPay祭",
+   "name": "SIXPAD公式 コアベルト2 EMS 腹筋 腹筋ベルト 体幹 背筋 ながらトレーニング EMS シックスパッド バレンタインギフト 専用コントローラー付",
    "shop": "MTGYahoo!ショッピング店",
    "price": 44990,
    "category": "トレーニングベルト",
@@ -2285,8 +2285,8 @@
    "per_kg": null,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmtgec%2F1935730109.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/mtgec_1935730109",
-   "review_avg": 4.53,
-   "review_count": 806,
+   "review_avg": 4.54,
+   "review_count": 808,
    "code": "mtgec_1935730109"
   },
   {
@@ -2407,7 +2407,7 @@
    "code": "advance1-shop_trainingbelt"
   },
   {
-   "name": "SIXPAD 公式ストア EMS 足 脚 レッグベルト2 巻いて始める太ももの筋トレ 専用コントローラー付 大腿四頭筋 脚 足 筋トレ EMS シックスパッド 超PayPay祭",
+   "name": "SIXPAD 公式ストア EMS 足 脚 レッグベルト2 巻いて始める太ももの筋トレ 専用コントローラー付 大腿四頭筋 脚 足 筋トレ EMS シックスパッド",
    "shop": "MTGYahoo!ショッピング店",
    "price": 49940,
    "category": "トレーニングベルト",
@@ -2415,8 +2415,8 @@
    "per_kg": null,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fmtgec%2F1568630109.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/mtgec_1568630109",
-   "review_avg": 4.43,
-   "review_count": 107,
+   "review_avg": 4.44,
+   "review_count": 108,
    "code": "mtgec_1568630109"
   },
   {
@@ -2715,7 +2715,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbabycresco%2Fambique-16.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/babycresco_ambique-16",
    "review_avg": 4.72,
-   "review_count": 351,
+   "review_count": 353,
    "code": "babycresco_ambique-16"
   },
   {
@@ -2831,8 +2831,8 @@
    "per_kg": null,
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fcscjp%2F8600hu10y01-500.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/cscjp_8600hu10y01-500",
-   "review_avg": 4.63,
-   "review_count": 134,
+   "review_avg": 4.64,
+   "review_count": 135,
    "code": "cscjp_8600hu10y01-500"
   },
   {

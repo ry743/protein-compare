@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 06:23",
+ "updated": "2026-12-24 06:25",
  "sample": false,
  "items": [
   {
@@ -13,8 +13,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-770.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-770",
-   "review_avg": 4.52,
-   "review_count": 73,
+   "review_avg": 4.53,
+   "review_count": 74,
    "code": "grong_grong-770"
   },
   {
@@ -58,8 +58,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-771",
-   "review_avg": 4.52,
-   "review_count": 634,
+   "review_avg": 4.51,
+   "review_count": 635,
    "code": "grong_grong-771"
   },
   {
@@ -133,8 +133,8 @@
    "group": "その他",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fmxpfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_mxpfl-ch",
-   "review_avg": 4.65,
-   "review_count": 116,
+   "review_avg": 4.64,
+   "review_count": 119,
    "code": "x-plosion_mxpfl-ch"
   },
   {
@@ -149,7 +149,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-715",
    "review_avg": 4.4,
-   "review_count": 806,
+   "review_count": 807,
    "code": "grong_grong-715"
   },
   {
@@ -166,6 +166,36 @@
    "review_avg": 4.36,
    "review_count": 157,
    "code": "libertylife_s-soy-02"
+  },
+  {
+   "name": "ツインたんぱく 大豆＋ホエイ いいとこ取りプロテイン プレーンタイプ3kg ボディウイング",
+   "shop": "公式ボディウイング プロテインストア",
+   "price": 9430,
+   "grams": 3000,
+   "per_kg": 3143,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fbweppl03.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/bodywings_bweppl03",
+   "review_avg": 4.5,
+   "review_count": 52,
+   "code": "bodywings_bweppl03"
+  },
+  {
+   "name": "ツインたんぱく 大豆＋ホエイ いいとこ取りプロテイン チョコレート3kg ボディウイング",
+   "shop": "公式ボディウイング プロテインストア",
+   "price": 9730,
+   "grams": 3000,
+   "per_kg": 3243,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fbwepch03.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/bodywings_bwepch03",
+   "review_avg": 4.57,
+   "review_count": 142,
+   "code": "bodywings_bwepch03"
   },
   {
    "name": "ソイプロテイン 1kg ザプロ 選べる8フレーバー ダイエット 低脂質 低糖質 低カロリー 植物性 プロテイン リッチチョコ 黒ごまきなこ ほうじ茶 爆買 超PayPay祭",
@@ -194,7 +224,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-596.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-596",
    "review_avg": 4.45,
-   "review_count": 1114,
+   "review_count": 1115,
    "code": "grong_grong-596"
   },
   {
@@ -268,8 +298,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fnippon-shinyaku%2F4522b1.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/nippon-shinyaku_4522b1",
-   "review_avg": 4.41,
-   "review_count": 243,
+   "review_avg": 4.42,
+   "review_count": 247,
    "code": "nippon-shinyaku_4522b1"
   },
   {
@@ -301,6 +331,21 @@
    "review_avg": 4.57,
    "review_count": 233,
    "code": "osharecafe_6025017"
+  },
+  {
+   "name": "ホエイプロテイン3kg 無添加 ナチュラル ボディウイング",
+   "shop": "公式ボディウイング プロテインストア",
+   "price": 13280,
+   "grams": 3000,
+   "per_kg": 4427,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fbodywing-wn3.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/bodywings_bodywing-wn3",
+   "review_avg": 4.66,
+   "review_count": 908,
+   "code": "bodywings_bodywing-wn3"
   },
   {
    "name": "◆ザバス ソイプロテイン ココア味 900g",
@@ -361,6 +406,21 @@
    "review_avg": 4.59,
    "review_count": 695,
    "code": "x-plosion_wpcfl-co"
+  },
+  {
+   "name": "エクスプロージョン WPC 3kg バナナ味 100%ホエイプロテイン 大容量",
+   "shop": "X-PLOSION Yahoo!店",
+   "price": 13790,
+   "grams": 3000,
+   "per_kg": 4597,
+   "protein_pct": 74.4,
+   "per_kg_protein": 6179,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ba.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-ba",
+   "review_avg": 4.61,
+   "review_count": 416,
+   "code": "x-plosion_wpcfl-ba"
   },
   {
    "name": "エクスプロージョン WPC 3kg フルーツオレ味 100%ホエイプロテイン 大容量",
@@ -434,7 +494,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-an.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-an",
    "review_avg": 4.65,
-   "review_count": 225,
+   "review_count": 226,
    "code": "x-plosion_wpcfl-an"
   },
   {
@@ -496,21 +556,6 @@
    "review_avg": 4.74,
    "review_count": 138,
    "code": "x-plosion_104990765"
-  },
-  {
-   "name": "エクスプロージョン WPC 3kg やや甘い スイーツ サワ―ヨーグルト味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-yo.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-yo",
-   "review_avg": 4.22,
-   "review_count": 115,
-   "code": "x-plosion_wpcfl-yo"
   },
   {
    "name": "エクスプロージョン WPC 3kg ピーチ味 100%ホエイプロテイン 大容量",
@@ -588,21 +633,6 @@
    "code": "x-plosion_wpcfl-mng"
   },
   {
-   "name": "エクスプロージョン WPC 3kg はちみつ味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-honey.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-honey",
-   "review_avg": 4.65,
-   "review_count": 40,
-   "code": "x-plosion_wpcfl-honey"
-  },
-  {
    "name": "リミテスト ホエイプロテイン ULTRA VALUE ココア味 人工甘味料不使用 【3kg（約86食分）】爆買",
    "shop": "リミテスト公式 Yahoo!ショップ",
    "price": 14500,
@@ -633,6 +663,21 @@
    "code": "alpron_wdoun"
   },
   {
+   "name": "ホエイプロテイン1kg 無添加 ナチュラル ボディウイング",
+   "shop": "公式ボディウイング プロテインストア",
+   "price": 4880,
+   "grams": 1000,
+   "per_kg": 4880,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "ホエイ",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbodywings%2Fbodywing-wn1.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/bodywings_bodywing-wn1",
+   "review_avg": 4.51,
+   "review_count": 1484,
+   "code": "bodywings_bodywing-wn1"
+  },
+  {
    "name": "ソイプロテイン 700g チョコ バナナ カフェオレ レビューで500円OFF ダイエット 置き換え 健康 美容 乳酸菌100億 ビタミン11種 美味しい 飲みやすい 爆買",
    "shop": "SOLIA SHOP Yahoo!店",
    "price": 3480,
@@ -643,8 +688,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fbabycresco%2Fambique-17.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/babycresco_ambique-17",
-   "review_avg": 4.54,
-   "review_count": 746,
+   "review_avg": 4.55,
+   "review_count": 749,
    "code": "babycresco_ambique-17"
   },
   {
@@ -719,7 +764,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-pr.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-pr",
    "review_avg": 4.46,
-   "review_count": 3031,
+   "review_count": 3033,
    "code": "virginbeautyshop_ta-the-pr"
   },
   {
@@ -899,7 +944,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsundrugec%2F4902777302102.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sundrugec_4902777302102",
    "review_avg": 4.73,
-   "review_count": 737,
+   "review_count": 736,
    "code": "sundrugec_4902777302102"
   },
   {
@@ -1094,7 +1139,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Freal-style%2Fbld0002.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/real-style_bld0002",
    "review_avg": 4.59,
-   "review_count": 2513,
+   "review_count": 2514,
    "code": "real-style_bld0002"
   },
   {
@@ -1244,7 +1289,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fultora-official%2Frnwdp01.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/ultora-official_rnwdp01",
    "review_avg": 4.59,
-   "review_count": 184,
+   "review_count": 185,
    "code": "ultora-official_rnwdp01"
   },
   {
@@ -1484,7 +1529,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunao-syokudou%2Fkas.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sunao-syokudou_kas",
    "review_avg": 4.69,
-   "review_count": 295,
+   "review_count": 296,
    "code": "sunao-syokudou_kas"
   },
   {
