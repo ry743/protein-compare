@@ -5,7 +5,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://ry743.github.io/protein-compare/"
 SID, PID_Y, PID_X = "3790498", "892763473", "892763644"
-DATE = "2026-12-10"
+DATE = "2026-12-26"
 
 def rd(p): return open(os.path.join(ROOT, p), encoding="utf-8").read()
 def wr(p, s): open(os.path.join(ROOT, p), "w", encoding="utf-8").write(s)
