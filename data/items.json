@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 06:27",
+ "updated": "2026-12-31 10:23",
  "sample": false,
  "items": [
   {
@@ -43,8 +43,8 @@
    "group": "その他",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fsmpfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_smpfl-ch",
-   "review_avg": 4.22,
-   "review_count": 82,
+   "review_avg": 4.23,
+   "review_count": 83,
    "code": "x-plosion_smpfl-ch"
   },
   {
@@ -59,7 +59,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-771.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-771",
    "review_avg": 4.52,
-   "review_count": 646,
+   "review_count": 650,
    "code": "grong_grong-771"
   },
   {
@@ -134,7 +134,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-715.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-715",
    "review_avg": 4.4,
-   "review_count": 815,
+   "review_count": 817,
    "code": "grong_grong-715"
   },
   {
@@ -149,7 +149,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Flibertylife%2Fs-soy-02.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/libertylife_s-soy-02",
    "review_avg": 4.35,
-   "review_count": 160,
+   "review_count": 161,
    "code": "libertylife_s-soy-02"
   },
   {
@@ -179,7 +179,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fvirginbeautyshop%2Fta-the-prs.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/virginbeautyshop_ta-the-prs",
    "review_avg": 4.36,
-   "review_count": 448,
+   "review_count": 449,
    "code": "virginbeautyshop_ta-the-prs"
   },
   {
@@ -208,8 +208,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fperform-milim%2Fjakssoyprotein.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/perform-milim_jakssoyprotein",
-   "review_avg": 4.46,
-   "review_count": 242,
+   "review_avg": 4.47,
+   "review_count": 243,
    "code": "perform-milim_jakssoyprotein"
   },
   {
@@ -374,7 +374,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-ch.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-ch",
    "review_avg": 4.65,
-   "review_count": 3262,
+   "review_count": 3264,
    "code": "x-plosion_wpcfl-ch"
   },
   {
@@ -418,8 +418,8 @@
    "group": "ホエイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-mo.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-mo",
-   "review_avg": 4.49,
-   "review_count": 403,
+   "review_avg": 4.5,
+   "review_count": 405,
    "code": "x-plosion_wpcfl-mo"
   },
   {
@@ -449,7 +449,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-cam.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-cam",
    "review_avg": 4.63,
-   "review_count": 351,
+   "review_count": 353,
    "code": "x-plosion_wpcfl-cam"
   },
   {
@@ -496,21 +496,6 @@
    "review_avg": 4.65,
    "review_count": 226,
    "code": "x-plosion_wpcfl-an"
-  },
-  {
-   "name": "エクスプロージョン WPC 3kg メロン味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": 73.5,
-   "per_kg_protein": 6254,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-mel.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-mel",
-   "review_avg": 4.66,
-   "review_count": 223,
-   "code": "x-plosion_wpcfl-mel"
   },
   {
    "name": "エクスプロージョン WPC 3kg ブラッドオレンジ味 100%ホエイプロテイン 大容量",
@@ -613,24 +598,9 @@
    "group": "ホエイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-me.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-me",
-   "review_avg": 4.49,
-   "review_count": 53,
+   "review_avg": 4.5,
+   "review_count": 54,
    "code": "x-plosion_wpcfl-me"
-  },
-  {
-   "name": "エクスプロージョン WPC 3kg レモン味 100%ホエイプロテイン 大容量",
-   "shop": "X-PLOSION Yahoo!店",
-   "price": 13790,
-   "grams": 3000,
-   "per_kg": 4597,
-   "protein_pct": null,
-   "per_kg_protein": null,
-   "group": "ホエイ",
-   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fx-plosion%2Fwpcfl-lemon.html",
-   "image": "https://item-shopping.c.yimg.jp/i/j/x-plosion_wpcfl-lemon",
-   "review_avg": 4.1,
-   "review_count": 52,
-   "code": "x-plosion_wpcfl-lemon"
   },
   {
    "name": "エクスプロージョン WPC 3kg マンゴー味 100%ホエイプロテイン 大容量",
@@ -899,7 +869,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-399.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-399",
    "review_avg": 4.53,
-   "review_count": 7452,
+   "review_count": 7453,
    "code": "grong_grong-399"
   },
   {
@@ -974,7 +944,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgrong%2Fgrong-184.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/grong_grong-184",
    "review_avg": 4.43,
-   "review_count": 6675,
+   "review_count": 6679,
    "code": "grong_grong-184"
   },
   {
@@ -1349,7 +1319,7 @@
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Falpron%2Flight001.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/alpron_light001",
    "review_avg": 4.48,
-   "review_count": 1605,
+   "review_count": 1606,
    "code": "alpron_light001"
   },
   {
@@ -1543,8 +1513,8 @@
    "group": "ソイ",
    "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fsunao-syokudou%2Fkas.html",
    "image": "https://item-shopping.c.yimg.jp/i/j/sunao-syokudou_kas",
-   "review_avg": 4.68,
-   "review_count": 298,
+   "review_avg": 4.69,
+   "review_count": 299,
    "code": "sunao-syokudou_kas"
   },
   {
@@ -1651,6 +1621,21 @@
    "review_avg": 4.71,
    "review_count": 34,
    "code": "choice-protein_129544223"
+  },
+  {
+   "name": "WPI アイソレート グラスフェッド ホエイプロテイン ココア 1kg 無添加 Choice(チョイス) 人工甘味料不使用 ホエイ プロテイン ダイエット",
+   "shop": "Choice公式 Yahoo!ショッピング店",
+   "price": 10289,
+   "grams": 1000,
+   "per_kg": 10289,
+   "protein_pct": null,
+   "per_kg_protein": null,
+   "group": "WPI",
+   "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3790498&pid=892763473&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fchoice-protein%2F147135141.html",
+   "image": "https://item-shopping.c.yimg.jp/i/j/choice-protein_147135141",
+   "review_avg": 4.45,
+   "review_count": 20,
+   "code": "choice-protein_147135141"
   },
   {
    "name": "グリコホエイプロテイン　高たんぱく低糖質プレーン680g 【送料込み】",
