@@ -39,7 +39,7 @@ P("soy-vs-wpi","ソイプロテインとWPIの違い｜どっちを選ぶ？原�
  OL("<b>アレルギーはある？</b>　乳ならソイ、大豆ならWPIが候補（必ず表示を確認）","<b>牛乳で、おなかがゆるくなる？</b>　はい → ソイかWPI","<b>価格を抑えたい？</b>　はい → ソイから探す","<b>タンパク質の割合を重視する？</b>　はい → WPIも候補")),
  ("いまの安い順ランキング",
  '<p>1食30gあたりの価格が、安い順のランキングです。</p>')],
- ["guide-types","soy-protein","cheap-wpi","cheap-soy","protein-lactose"],
+ ["whey-soy-dochira","guide-types","soy-protein","cheap-wpi","cheap-soy","protein-lactose"],
  live=[dict(title="ソイの安い順（上位5件）",src="items",group="ソイ",sort="price",n=5),dict(title="WPIの安い順（上位5件）",src="items",group="WPI",sort="price",n=5)],
  tail=[("よくある質問",QA(("ソイとWPI、タンパク質が多いのは？","商品によって違います。1食あたりのタンパク質量を、成分表示で比べてください。"),("乳糖が気になる場合は？","ソイは乳糖を含みません。WPIは少なめですが、体質によります。不安なときは、医師に相談してください。"),("初心者には、どちらがおすすめ？","アレルギーや体質に問題がなければ、価格が手ごろなほうから、小容量で試す方法があります。")))]),
 
